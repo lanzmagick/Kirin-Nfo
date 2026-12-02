@@ -1,12 +1,35 @@
 # Kirin-Nfo
 
-**Kirin-Nfo** ialah pusat maklumat dan rujukan berkaitan GitHub, pembangunan projek dan perkara teknikal lain.
+**Kirin-Nfo** ialah pusat maklumat dan rujukan teknikal peribadi. Kandungan utama ditulis dalam **Bahasa Melayu** supaya mudah dicari dan dirujuk semula.
 
-## Kandungan
+## Kategori di root
 
-- [Panduan GitHub dalam Bahasa Melayu](github/README.md) — indeks dokumentasi GitHub.
-- [Rujukan 25 pilihan GitHub Actions](github/WORKFLOW_OPTIONS_REFERENCE.md) — idea input untuk Run workflow.
+Setiap folder mewakili bidang tugas yang berbeza. Nota dan panduan khusus hendaklah diletakkan dalam kategori yang sepadan.
 
-Semua panduan utama ditulis dalam Bahasa Melayu supaya mudah dirujuk semula. Nama teknikal seperti Actions, workflow, branch, release dan pull request dikekalkan apabila perlu.
+| Folder | Kegunaan |
+|---|---|
+| [github/](github/README.md) | GitHub, Actions, workflow, release, keselamatan dan automasi |
+| [android/](android/README.md) | Pembangunan aplikasi Android dan pengedaran APK/AAB |
+| [kotlin-gradle/](kotlin-gradle/README.md) | Kotlin, Gradle, dependencies dan sistem binaan |
+| [discord/](discord/README.md) | Discord API, bot, voice dan library audio |
+| [media-tools/](media-tools/README.md) | FFmpeg, yt-dlp, aria2, Gallery-dl dan pemprosesan media |
+| [cloudflare/](cloudflare/README.md) | Workers, Pages, D1, R2 dan backend |
+| [linux/](linux/README.md) | Linux, terminal, server dan rangkaian |
+| [game-development/](game-development/README.md) | Godot, pembangunan game, grafik dan prestasi |
+| [sourcemod-l4d2/](sourcemod-l4d2/README.md) | SourceMod, SourcePawn dan plugin Left 4 Dead 2 |
 
-> Dokumen ialah bahan rujukan. Contoh konfigurasi perlu disemak dan disesuaikan sebelum digunakan. Ia tidak bermaksud ciri tersebut telah diaktifkan dalam mana-mana projek.
+## Panduan GitHub
+
+- [Indeks dokumentasi GitHub](github/README.md)
+- [Rujukan 25 pilihan Run workflow](github/WORKFLOW_OPTIONS_REFERENCE.md)
+
+## Peraturan penyusunan
+
+1. Letakkan setiap maklumat dalam folder mengikut bidang tugasnya.
+2. Gunakan fail `README.md` sebagai indeks bagi setiap kategori.
+3. Pecahkan topik besar kepada fail Markdown berasingan supaya mudah dicari.
+4. Tulis penerangan dalam Bahasa Melayu; kekalkan istilah teknikal asal apabila perlu.
+5. Sertakan sumber rasmi, contoh dan nota versi apabila sesuai.
+6. Jangan campurkan rahsia, token, kata laluan atau data peribadi dalam dokumentasi.
+7. Dokumen rujukan tidak bermaksud sesuatu konfigurasi telah diaktifkan dalam projek.
+
