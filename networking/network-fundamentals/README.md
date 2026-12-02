@@ -1,12 +1,8 @@
-# Network Fundamentals
+# Asas Rangkaian Komputer
 
-Subfolder ini menghimpunkan rujukan tentang OSI and TCP/IP models, Ethernet, addressing, subnetting, routing and network devices.
+TCP/IP, OSI, IP, subnet, router, switch, DHCP dan DNS.
 
-## Skop
-- OSI and TCP/IP models.
-- Ethernet.
-- Addressing.
-- Subnetting.
-- Routing and network devices.
+## Panduan utama
+- [Asas Rangkaian Komputer](Asas%20rangkaian%20komputer.md)
 
-Panduan induk: [Networking](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
