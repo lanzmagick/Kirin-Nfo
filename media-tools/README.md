@@ -16,3 +16,7 @@ Pemasangan, command line, codec, container, protokol, streaming, output template
 - Jangan simpan cookies, token atau header Authorization dalam Git.
 - Semak format dan protocol yang disokong sebelum membina pipeline.
 - Tapis maklumat sulit daripada log.
+
+## Kamus istilah
+
+- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
