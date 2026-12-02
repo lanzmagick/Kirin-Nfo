@@ -6,6 +6,7 @@
 - **Assumption:** Andaian yang digunakan apabila maklumat belum lengkap.
 - **Dependency:** Komponen luaran yang diperlukan oleh projek.
 - **Architecture Decision:** Rekod sebab sesuatu struktur atau teknologi dipilih.
+- **ADR (Architecture Decision Record):** Dokumen ringkas yang menyimpan konteks, pilihan, keputusan, trade-off dan kesan keputusan seni bina.
 - **Test Plan:** Dokumen yang menyatakan ujian, persekitaran dan hasil dijangka.
 - **Regression:** Kerosakan fungsi yang sebelum ini berfungsi selepas perubahan dibuat.
 - **Reproduction Steps:** Langkah khusus untuk menghasilkan semula bug.
@@ -18,3 +19,9 @@
 - **Known Issue:** Masalah yang diketahui tetapi belum diselesaikan.
 - **Handoff:** Penyerahan source, arahan build, test evidence dan maklumat maintenance.
 - **Reproducible Build:** Build yang boleh dihasilkan semula dengan input dan persekitaran yang dikawal.
+- **Risk Register:** Rekod risiko, kebarangkalian, impak, mitigasi dan pemilik tindakan.
+- **Compatibility Matrix:** Jadual platform, versi dan konfigurasi yang benar-benar disokong atau diuji.
+- **PMIS:** Project Management Information System; sistem untuk merekod dan memantau maklumat projek seperti tugas, jadual, risiko, keputusan dan laporan.
+- **AI Handoff:** Penyerahan konteks projek yang membolehkan manusia atau AI menyambung kerja dengan sumber kebenaran dan status yang jelas.
+- **Project Context:** Dokumen ringkas yang menerangkan identiti, struktur, branch, versi, dependency, peraturan dan keadaan projek semasa.
+- **PISM2X:** Istilah yang belum dikenal pasti dengan yakin. Jangan anggap ia PMIS atau nama framework tertentu; rujuk nota istilah belum disahkan sehingga nama penuh atau sumber rasmi diketahui.
