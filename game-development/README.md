@@ -16,3 +16,7 @@ Game architecture, 2D/3D, asset pipeline, animation, input, UI, physics, profili
 - Ukur prestasi pada peranti sasaran.
 - Gunakan collision dan texture yang sesuai.
 - Nyatakan versi Godot apabila API atau menu editor berubah.
+
+## Kamus istilah
+
+- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
