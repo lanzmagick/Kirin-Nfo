@@ -10,6 +10,7 @@ Subfolder ini ialah rekod operasi untuk memastikan projek boleh disambung oleh m
 - [Panduan Sambung Projek Lama](Panduan%20sambung%20projek%20lama.md) — cara bermula semula dengan bukti terkini.
 - [Log Perubahan, Keputusan dan Known Issues](Log%20perubahan%20keputusan%20dan%20known%20issues.md) — rekod keputusan dan masalah belum selesai.
 - [Nota Istilah Belum Disahkan](Nota%20istilah%20belum%20disahkan.md) — istilah yang memerlukan nama penuh atau konteks.
+- [Roadmap Pengembangan Rujukan dan Gap](Roadmap%20pengembangan%20rujukan%20dan%20gap.md) — senarai topik yang sudah ada, belum lengkap, perlu diuji atau perlu disahkan.
 
 </details>
 
