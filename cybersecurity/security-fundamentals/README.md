@@ -1,14 +1,8 @@
-# Security Fundamentals
+# Asas Keselamatan Siber
 
-Subfolder ini menghimpunkan rujukan tentang threat modeling, risk, authentication, authorization, MFA, encryption, patching and backups.
+CIA, threat modeling, MFA, encryption, patching dan incident response.
 
-## Skop
-- Threat modeling.
-- Risk.
-- Authentication.
-- Authorization.
-- MFA.
-- Encryption.
-- Patching and backups.
+## Panduan utama
+- [Asas Keselamatan Siber](Asas%20keselamatan%20siber.md)
 
-Panduan induk: [Cybersecurity](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
