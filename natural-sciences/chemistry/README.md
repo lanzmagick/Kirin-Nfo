@@ -1,5 +1,8 @@
-# Chemistry
+# Pengenalan Kimia
 
-Subfolder ini menghimpunkan rujukan tentang atom, jadual berkala, ikatan kimia, tindak balas, asid, bes dan larutan.
+Atom, jadual berkala, ikatan, persamaan tindak balas, mol dan keselamatan.
 
-Panduan induk: [Natural Sciences](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Pengenalan Kimia](Pengenalan%20kimia.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
