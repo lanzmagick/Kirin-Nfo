@@ -22,7 +22,7 @@ Panduan ini ialah peta pemilihan dan workflow. Semak dokumentasi rasmi setiap al
 
 Jangan keliru antara **model** dengan **agent**. Model menjana dan menganalisis; agent menyediakan akses kepada fail, terminal, Git, ujian dan tools supaya kerja boleh dibuat dalam repository. Hasil agent masih perlu diperiksa oleh developer.
 
-Custom GPT pula bukan syarat untuk membina app. Jika penciptaan Custom GPT tidak tersedia pada akaun, gunakan Project instructions, fail context, prompt yang boleh diulang dan panduan dalam repository. Polisi dan ketersediaan GPT tersuai boleh berubah mengikut akaun/workspace.
+Custom GPT pula bukan syarat untuk membina app. Ia konfigurasi assistant dengan arahan, knowledge dan tools, bukan satu bahasa programming atau IDE. Ketersediaannya bergantung pada akaun/workspace; halaman bantuan OpenAI yang disemak pada 3 Disember 2026 menyatakan penciptaan/penerbitan GPT baharu tidak tersedia pada akaun peribadi Free, Go, Plus dan Pro. Gunakan Project instructions, fail context, prompt boleh ulang dan panduan dalam repository sebagai alternatif yang lebih mudah dipindahkan.
 
 ## 2. Pilihan ChatGPT dan coding workflow
 
@@ -39,6 +39,19 @@ Custom GPT pula bukan syarat untuk membina app. Jika penciptaan Custom GPT tidak
 Untuk coding, Codex boleh digunakan melalui pengalaman web/cloud, CLI dan IDE extension. Dokumentasi OpenAI menyenaraikan integrasi editor seperti VS Code, Cursor dan Windsurf, serta pilihan Xcode dan JetBrains. Pilih cara yang sesuai dengan cara kerja dan akses akaun.
 
 **Amalan penting:** minta agent buat satu perubahan yang jelas, periksa diff, jalankan test/build dan simpan checkpoint Git. Jangan beri arahan besar yang mengubah seluruh repo tanpa plan dan acceptance criteria.
+
+
+### Cara memilih model AI
+
+Nama dan susunan model berubah dari semasa ke semasa, jadi pilih berdasarkan kerja, bukan nombor model semata-mata:
+
+- **Planning dan architecture:** gunakan model yang kuat dalam reasoning dan boleh membaca konteks panjang.
+- **Coding dan debugging:** pilih model/coding agent yang boleh memahami banyak fail, menerangkan diff dan menjalankan tool.
+- **UI dan visual:** gunakan model multimodal untuk menilai screenshot, serta image generation untuk menghasilkan konsep artwork.
+- **Tugas kecil/rutin:** model yang lebih pantas dan menjimatkan boleh digunakan jika kualitinya mencukupi.
+- **Dokumentasi semasa:** gunakan web search atau sumber rasmi; jangan bergantung pada ingatan model untuk API yang kerap berubah.
+
+Contoh ekosistem agent yang boleh dibandingkan termasuk OpenAI Codex, GitHub Copilot, Claude agents dan Gemini-based agents. VS Code dan Android Studio menyokong pilihan agent/model yang berbeza; semak sokongan dan syarat akaun semasa. Tidak perlu memasang semua serentak—uji satu atau dua pilihan dengan task yang sama dan bandingkan ketepatan, kos serta kemudahan review.
 
 ## 3. Alat yang biasa digabungkan dengan GPT
 
@@ -288,18 +301,18 @@ Jangan ubah behavior atau branding tanpa menerangkan sebabnya.
 
 Sediakan dokumen yang pendek, jelas dan dikemas kini:
 
-- \`README.md\` — tujuan dan cara menjalankan projek.
-- \`AGENTS.md\` atau arahan agent setara — peraturan coding untuk agent yang menyokongnya.
-- \`PROJECT_CONTEXT.md\` — branch, commit, architecture, versi, feature status dan known issues.
-- \`ARCHITECTURE.md\` — modul, data flow, backend dan integrasi.
-- \`CHANGELOG.md\` — perubahan mengikut versi.
-- \`docs/\` — keputusan, API, test plan dan spesifikasi feature.
+- `README.md` — tujuan dan cara menjalankan projek.
+- `AGENTS.md` atau arahan agent setara — peraturan coding untuk agent yang menyokongnya.
+- `PROJECT_CONTEXT.md` — branch, commit, architecture, versi, feature status dan known issues.
+- `ARCHITECTURE.md` — modul, data flow, backend dan integrasi.
+- `CHANGELOG.md` — perubahan mengikut versi.
+- `docs/` — keputusan, API, test plan dan spesifikasi feature.
 
 Jangan menduplikasi semua dokumentasi dalam satu fail yang terlalu panjang. Letakkan maklumat di folder tanggungjawab masing-masing dan pautkan melalui README.
 
 ## 8. Keselamatan dan hak milik projek
 
-- Jangan masukkan API key, password, bot token, private key, keystore atau \`.env\` sebenar ke chat, prompt, commit atau screenshot.
+- Jangan masukkan API key, password, bot token, private key, keystore atau `.env` sebenar ke chat, prompt, commit atau screenshot.
 - Gunakan secret manager/environment variables dan permission minimum.
 - Semak dependency, package name, license, update activity dan supply-chain risk.
 - Periksa sama ada prompt-to-app platform menyimpan code, data, credentials atau deployment dalam akaun mereka.
@@ -372,5 +385,20 @@ Jangan menduplikasi semua dokumentasi dalam satu fail yang terlalu panjang. Leta
 ### Blogger
 - [Blogger Developer Documentation](https://developers.google.com/blogger/)
 - [Blogger Help: Edit HTML and CSS](https://support.google.com/blogger/answer/176245)
+
+
+## Rujukan dalaman Kirin-Nfo
+
+Gunakan panduan platform khusus selepas memilih stack:
+
+- [Android](../../android/README.md) — app native, build dan release.
+- [Web Development](../../web-development/README.md) — HTML, CSS, JavaScript dan accessibility.
+- [Blogger](../../blogger/README.md) — theme XML, widget, SEO dan performance.
+- [GitHub](../../github/README.md) — repository, Actions, Pages dan Releases.
+- [Cloudflare](../../cloudflare/README.md) — Workers, storage, database dan backend.
+- [Databases](../../databases/README.md) — SQL dan database design.
+- [Game Development](../../game-development/README.md) — Godot, 2D/3D dan game UI.
+- [SourceMod L4D2](../../sourcemod-l4d2/README.md) — plugin SourcePawn dan game server testing.
+- [Digital Design / UI UX](../../digital-design/ui-ux/README.md) — visual style, design system, motion dan loading.
 
 Tarikh semakan: 3 Disember 2026. Semak semula dokumentasi dan status perkhidmatan sebelum memilih alat untuk projek sebenar.
