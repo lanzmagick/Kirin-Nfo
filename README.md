@@ -4,25 +4,25 @@
 
 ## Kamus istilah
 
-- [Kamus Istilah Teknologi](GLOSSARY.md) — istilah umum daripada A hingga Z.
+- [Kamus Istilah Teknologi](Glossary.md) — istilah umum daripada A hingga Z.
 
 ## Kategori di root
 
 | Folder | Panduan utama | Skop |
 |---|---|---|
-| [github/](github/README.md) | [Penyelenggaraan repository](github/GITHUB_REPOSITORY_MAINTENANCE.md) | GitHub, Actions, workflow, release dan keselamatan |
-| [android/](android/README.md) | [Panduan aplikasi Android](android/ANDROID_APP_GUIDE.md) | Struktur aplikasi, manifest, permission, APK/AAB dan signing |
-| [kotlin-gradle/](kotlin-gradle/README.md) | [Kotlin](kotlin-gradle/KOTLIN_LANGUAGE_GUIDE.md) · [Gradle](kotlin-gradle/GRADLE_BUILD_GUIDE.md) | Bahasa Kotlin, coroutine, dependencies dan build |
-| [discord/](discord/README.md) | [Discord Developer Guide](discord/DISCORD_DEVELOPER_GUIDE.md) | API, bot, Gateway, interactions dan voice |
-| [media-tools/](media-tools/README.md) | [Media Toolchain](media-tools/MEDIA_TOOLCHAIN_GUIDE.md) | FFmpeg, yt-dlp, aria2 dan Gallery-dl |
-| [cloudflare/](cloudflare/README.md) | [Cloudflare Workers](cloudflare/CLOUDFLARE_WORKERS_GUIDE.md) | Workers, Wrangler, D1, R2, CORS dan backend |
-| [linux/](linux/README.md) | [Linux Commands](linux/LINUX_COMMANDS_GUIDE.md) | Terminal, fail, permission, servis dan rangkaian |
-| [game-development/](game-development/README.md) | [Godot Game Development](game-development/GODOT_GAME_DEV_GUIDE.md) | Scene, node, GDScript, 3D, UI dan export |
-| [sourcemod-l4d2/](sourcemod-l4d2/README.md) | [SourceMod & SourcePawn](sourcemod-l4d2/SOURCEMOD_SOURCEPAWN_GUIDE.md) | Plugin L4D2, event, hook, timer dan debugging |
+| [github/](github/README.md) | [Penyelenggaraan repository](github/Github%20repository%20maintenance.md) | GitHub, Actions, workflow, release dan keselamatan |
+| [android/](android/README.md) | [Panduan aplikasi Android](android/Android%20app%20guide.md) | Struktur aplikasi, manifest, permission, APK/AAB dan signing |
+| [kotlin-gradle/](kotlin-gradle/README.md) | [Kotlin](kotlin-gradle/Kotlin%20language%20guide.md) · [Gradle](kotlin-gradle/Gradle%20build%20guide.md) | Bahasa Kotlin, coroutine, dependencies dan build |
+| [discord/](discord/README.md) | [Discord Developer Guide](discord/Discord%20developer%20guide.md) | API, bot, Gateway, interactions dan voice |
+| [media-tools/](media-tools/README.md) | [Media Toolchain](media-tools/Media%20toolchain%20guide.md) | FFmpeg, yt-dlp, aria2 dan Gallery-dl |
+| [cloudflare/](cloudflare/README.md) | [Cloudflare Workers](cloudflare/Cloudflare%20workers%20guide.md) | Workers, Wrangler, D1, R2, CORS dan backend |
+| [linux/](linux/README.md) | [Linux Commands](linux/Linux%20commands%20guide.md) | Terminal, fail, permission, servis dan rangkaian |
+| [game-development/](game-development/README.md) | [Godot Game Development](game-development/Godot%20game%20dev%20guide.md) | Scene, node, GDScript, 3D, UI dan export |
+| [sourcemod-l4d2/](sourcemod-l4d2/README.md) | [SourceMod & SourcePawn](sourcemod-l4d2/Sourcemod%20sourcepawn%20guide.md) | Plugin L4D2, event, hook, timer dan debugging |
 
 ## Panduan GitHub tambahan
 
-- [Rujukan 25 pilihan Run workflow](github/WORKFLOW_OPTIONS_REFERENCE.md)
+- [Rujukan 25 pilihan Run workflow](github/Workflow%20options%20reference.md)
 - [Indeks semua panduan GitHub](github/README.md)
 
 ## Cara mencari panduan
