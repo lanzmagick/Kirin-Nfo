@@ -3,9 +3,12 @@
 Rujukan reka bentuk visual dan pengalaman pengguna untuk produk digital, penerbitan dan media.
 
 ## Subfolder
-- [UI dan UX](ui-ux/README.md) — user research, information architecture, wireframe dan usability.
+- [UI dan UX](ui-ux/README.md) — user research, information architecture, wireframe, design system, accessibility dan usability testing.
 - [Graphic Design](graphic-design/README.md) — komposisi, hierarchy, grid dan aset visual.
 - [Typography dan Color](typography-color/README.md) — font, readability, contrast dan color systems.
+
+## Cara menggunakan UI/UX
+Mulakan dengan [kategori UI/UX](ui-ux/README.md) untuk proses penyelidikan, struktur maklumat, prototype, design tokens, ujian dan handoff. Gunakan panduan khusus platform di folder Android, SourceMod, GitHub Pages dan Blogger apabila masuk ke implementation.
 
 ## Kamus dan sumber
 - [Glossary](Glossary.md)
