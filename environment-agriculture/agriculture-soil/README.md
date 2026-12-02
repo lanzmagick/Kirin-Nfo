@@ -1,5 +1,8 @@
-# Agriculture dan Soil
+# Asas Pertanian dan Kesihatan Tanah
 
-Subfolder ini menghimpunkan rujukan tentang kesihatan tanah, kompos, pengairan, tanaman, crop rotation dan pertanian lestari.
+Tekstur tanah, pH, nutrien, kompos, pengairan, crop rotation dan pertanian lestari.
 
-Panduan induk: [Environment dan Agriculture](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Asas Pertanian dan Kesihatan Tanah](Asas%20pertanian%20dan%20kesihatan%20tanah.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
