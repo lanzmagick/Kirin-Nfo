@@ -1,5 +1,8 @@
-# Translation
+# Kaedah Penterjemahan dan Localization
 
-Subfolder ini menghimpunkan rujukan tentang kesetaraan makna, konteks, istilah, localization dan proses semakan.
+Kesetaraan makna, terminology, localization, semakan dan penggunaan terjemahan mesin.
 
-Panduan induk: [Languages dan Writing](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Kaedah Penterjemahan dan Localization](Kaedah%20penterjemahan%20dan%20localization.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
