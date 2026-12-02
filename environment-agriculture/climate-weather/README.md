@@ -1,5 +1,8 @@
-# Climate dan Weather
+# Cuaca, Iklim dan Perubahan Iklim
 
-Subfolder ini menghimpunkan rujukan tentang atmosfera, cuaca, iklim, kitaran karbon, data iklim dan risiko bencana.
+Unsur cuaca, sistem atmosfera, kesan rumah hijau, adaptasi dan mitigasi.
 
-Panduan induk: [Environment dan Agriculture](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Cuaca, Iklim dan Perubahan Iklim](Cuaca%20iklim%20dan%20perubahan%20iklim.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
