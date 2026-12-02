@@ -8,4 +8,7 @@ Subfolder untuk rujukan command line.
 - Archive, compression dan disk usage.
 - Package manager dan shell scripting.
 
+## Panduan terperinci
+- [Linux: Kit Diagnostik Terminal](LINUX_DIAGNOSTICS.md) — fail, disk, process, systemd, logs, rangkaian, permission dan pipeline.
+
 Istilah: [Kamus Linux](../GLOSSARY.md). Indeks: [Linux](../README.md).
