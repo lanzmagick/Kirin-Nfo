@@ -2,4 +2,7 @@
 
 Subfolder ini merangkumi b:section, b:widget, widget ID, includable, data tags, pageType dan conditional rendering.
 
+## Panduan
+- [Widgets data tags dan conditional Blogger](Widgets%20data%20tags%20dan%20conditional%20Blogger.md) — section, widget, data context, b:if, b:loop dan diagnosis layout.
+
 Panduan induk: [Blogger](../README.md). Kamus: [Glossary](../Glossary.md).
