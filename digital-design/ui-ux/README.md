@@ -1,12 +1,8 @@
-# UI dan UX
+# Asas UI UX dan Usability
 
-Subfolder ini menghimpunkan rujukan tentang user research, user journeys, information architecture, wireframes, prototyping and usability testing.
+User research, information architecture, wireframe, prototype dan usability testing.
 
-## Skop
-- User research.
-- User journeys.
-- Information architecture.
-- Wireframes.
-- Prototyping and usability testing.
+## Panduan utama
+- [Asas UI UX dan Usability](Asas%20UI%20UX%20dan%20usability.md)
 
-Panduan induk: [Digital Design](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
