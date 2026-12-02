@@ -20,3 +20,8 @@ Pemasangan, command line, codec, container, protokol, streaming, output template
 ## Kamus istilah
 
 - [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+## Subfolder
+
+- [FFmpeg](ffmpeg/README.md) — pemprosesan audio/video.
+- [Downloaders](downloaders/README.md) — yt-dlp, aria2 dan Gallery-dl.
+- [Streaming](streaming/README.md) — protokol dan penghantaran media.
