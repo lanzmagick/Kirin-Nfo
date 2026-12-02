@@ -1,19 +1,18 @@
 # Discord & API
 
-Folder ini mengumpulkan nota, panduan, contoh konfigurasi dan penyelesaian masalah berkaitan **Discord & API**.
+Folder ini mengumpulkan rujukan Discord API, bot dan sistem audio.
 
-## Skop rujukan
+## Panduan
 
-Rujukan Discord API, bot, library audio, Gateway, interactions, slash commands, permissions, intents, voice, audio streaming, OAuth2, rate limits dan deployment.
+- [Discord Developer Guide](DISCORD_DEVELOPER_GUIDE.md) — Application, Bot, Gateway, intents, slash commands, interactions, rate limits, voice dan keselamatan.
 
-## Susunan kandungan
+## Skop
 
-- Simpan setiap topik besar dalam fail Markdown berasingan.
-- Gunakan Bahasa Melayu untuk penerangan; kekalkan nama API, command, class dan istilah teknikal asal.
-- Sertakan contoh yang boleh diuji dan nyatakan versi alat/perisian jika ia penting.
-- Bezakan contoh umum dengan konfigurasi yang benar-benar digunakan dalam projek.
-- Jangan simpan token, kata laluan, keystore atau data peribadi di sini.
+Discord REST API, Gateway, OAuth2, permission, bot lifecycle, voice connection, audio pipeline, deployment dan pengurusan token.
 
-## Nota
+## Prinsip
 
-Panduan khusus akan ditambah mengikut keperluan. Folder ini menjadi tempat rujukan, bukan konfigurasi yang akan dijalankan secara automatik.
+- Gunakan permission dan intents minimum.
+- Simpan token dalam secret manager.
+- Hormati rate limits dan terma platform.
+- Tutup proses audio dan resource apabila task tamat.
