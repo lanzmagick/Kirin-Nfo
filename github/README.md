@@ -36,3 +36,8 @@ Folder ini menyimpan panduan GitHub dalam **Bahasa Melayu** untuk mengurus repos
 ## Kamus istilah
 
 - [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+## Subfolder
+
+- [Actions](actions/README.md) — workflow dan automasi.
+- [Git](git/README.md) — kawalan versi dan operasi Git.
+- [Releases](releases/README.md) — versioning dan pengedaran keluaran.
