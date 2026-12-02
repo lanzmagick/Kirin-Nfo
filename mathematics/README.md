@@ -7,9 +7,8 @@ Rujukan matematik untuk pemikiran logik, pengiraan, statistik dan asas sains kom
 - [Statistics dan Probability](statistics-probability/README.md) — taburan, ukuran, kebarangkalian dan inferens.
 - [Discrete Mathematics](discrete-mathematics/README.md) — graph, combinatorics, Boolean algebra dan algoritma.
 
-## Sumber pembelajaran
+## Kamus dan sumber
+- [Glossary](Glossary.md)
 - [OpenStax Mathematics](https://openstax.org/subjects/math)
 - [MIT OpenCourseWare Mathematics](https://ocw.mit.edu/collections/mathematics/)
 - [Khan Academy Mathematics](https://www.khanacademy.org/math)
-
-[Kamus Mathematics](Glossary.md)
