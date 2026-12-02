@@ -9,4 +9,7 @@ Subfolder ini khusus untuk automasi GitHub Actions.
 - Cache, artifacts dan upload ke GitHub Releases.
 - Permissions, reusable workflows dan troubleshooting.
 
+## Panduan terperinci
+- [Corak Workflow GitHub Actions yang Selamat](WORKFLOW_RELEASE_PATTERNS.md) — trigger, input manual, permission minimum, matrix build, prerelease, stable dan checklist.
+
 Istilah: [Kamus GitHub](../GLOSSARY.md). Panduan induk: [GitHub](../README.md).
