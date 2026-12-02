@@ -2,6 +2,10 @@
 
 **Kirin-Nfo** ialah pusat maklumat dan rujukan teknikal peribadi. Kandungan utama ditulis dalam **Bahasa Melayu** supaya mudah dicari dan dirujuk semula.
 
+## Kamus istilah
+
+- [Kamus Istilah Teknologi](GLOSSARY.md) — istilah umum daripada A hingga Z.
+
 ## Kategori di root
 
 | Folder | Panduan utama | Skop |
@@ -24,7 +28,7 @@
 ## Peraturan penyusunan
 
 1. Letakkan setiap maklumat dalam folder mengikut bidang tugasnya.
-2. Gunakan fail `README.md` sebagai indeks bagi setiap kategori.
+2. Gunakan fail README.md sebagai indeks bagi setiap kategori.
 3. Pecahkan topik besar kepada fail Markdown berasingan supaya mudah dicari.
 4. Tulis penerangan dalam Bahasa Melayu; kekalkan istilah teknikal asal apabila perlu.
 5. Sertakan sumber rasmi, contoh dan nota versi apabila sesuai.
