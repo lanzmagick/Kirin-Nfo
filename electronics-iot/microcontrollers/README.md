@@ -1,12 +1,8 @@
-# Microcontrollers
+# Pengenalan Microcontroller dan GPIO
 
-Subfolder ini menghimpunkan rujukan tentang Arduino, Raspberry Pi Pico, GPIO, firmware, serial communication and pin mapping.
+Board, firmware, GPIO, UART, I2C, SPI, power dan debugging.
 
-## Skop
-- Arduino.
-- Raspberry Pi Pico.
-- GPIO.
-- Firmware.
-- Serial communication and pin mapping.
+## Panduan utama
+- [Pengenalan Microcontroller dan GPIO](Pengenalan%20microcontroller%20dan%20GPIO.md)
 
-Panduan induk: [Electronics dan IoT](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
