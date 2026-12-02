@@ -29,10 +29,16 @@
 | [electronics-iot/](electronics-iot/README.md) | [Electronics dan IoT](electronics-iot/README.md) | Elektronik, microcontroller dan sensor |
 | [mathematics/](mathematics/README.md) | [Mathematics](mathematics/README.md) | Algebra, statistik, probability dan matematik diskret |
 | [productivity/](productivity/README.md) | [Productivity](productivity/README.md) | Dokumen, spreadsheet dan pengurusan pengetahuan |
+| [natural-sciences/](natural-sciences/README.md) | [Natural Sciences](natural-sciences/README.md) | Fizik, kimia dan biologi |
+| [geography/](geography/README.md) | [Geography](geography/README.md) | Geografi fizikal, manusia, peta dan GIS |
+| [history-culture/](history-culture/README.md) | [History dan Culture](history-culture/README.md) | Sejarah dunia, Asia Tenggara dan warisan budaya |
+| [economics-finance/](economics-finance/README.md) | [Economics dan Finance](economics-finance/README.md) | Ekonomi, kewangan peribadi dan literasi pelaburan |
+| [languages-writing/](languages-writing/README.md) | [Languages dan Writing](languages-writing/README.md) | Bahasa, penulisan akademik dan penterjemahan |
+| [environment-agriculture/](environment-agriculture/README.md) | [Environment dan Agriculture](environment-agriculture/README.md) | Ekologi, iklim, tanah dan pertanian |
 
 ## Bidang rujukan umum
 
-Repo ini juga merangkumi pengetahuan yang tidak terikat kepada projek perbualan atau satu platform tertentu. Setiap bidang baharu mempunyai kamus, tiga subfolder dan panduan praktikal.
+Repo ini turut merangkumi ilmu umum dan bidang bukan pengaturcaraan. Setiap kategori disusun dengan kamus, subfolder dan panduan praktikal.
 
 ## Panduan GitHub tambahan
 
