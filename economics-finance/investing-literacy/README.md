@@ -1,5 +1,8 @@
-# Investing Literacy
+# Literasi Pelaburan dan Risiko
 
-Subfolder ini menghimpunkan rujukan tentang risiko, pulangan, diversifikasi, saham, bon, dana dan pengesanan scam.
+Produk, risiko, pulangan, diversifikasi, disclosure dan pengesanan scam.
 
-Panduan induk: [Economics dan Finance](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Literasi Pelaburan dan Risiko](Literasi%20pelaburan%20dan%20risiko.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
