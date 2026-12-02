@@ -4,7 +4,7 @@ Folder ini mengumpulkan nota pentadbiran Linux dan server.
 
 ## Panduan
 
-- [Linux Commands Guide](LINUX_COMMANDS_GUIDE.md) — navigasi fail, grep/find, permission, process, systemd, SSH dan rangkaian.
+- [Linux Commands Guide](Linux%20commands%20guide.md) — navigasi fail, grep/find, permission, process, systemd, SSH dan rangkaian.
 
 ## Skop
 
@@ -19,7 +19,7 @@ Linux shell, package manager, filesystem, process, service, logs, networking, SS
 
 ## Kamus istilah
 
-- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+- [Kamus istilah](Glossary.md) — definisi ringkas istilah teknikal bidang ini.
 ## Subfolder
 
 - [Commands](commands/README.md) — arahan terminal dan shell.
