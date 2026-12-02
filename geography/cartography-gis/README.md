@@ -1,5 +1,8 @@
-# Cartography dan GIS
+# Peta, Koordinat dan GIS
 
-Subfolder ini menghimpunkan rujukan tentang peta, koordinat, skala, unjuran, data spatial dan remote sensing.
+Koordinat, projection, vector/raster, layer, metadata dan workflow GIS.
 
-Panduan induk: [Geography](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Peta, Koordinat dan GIS](Peta%20koordinat%20dan%20GIS.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
