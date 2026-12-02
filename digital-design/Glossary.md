@@ -26,3 +26,11 @@
 - **Responsive Design:** Reka bentuk yang menyesuaikan layout dengan ruang dan keadaan paparan.
 - **Adaptive Layout:** Susun atur yang memilih komposisi sesuai berdasarkan ruang atau ciri platform.
 - **Reduced Motion:** Pilihan mengurangkan atau mematikan pergerakan bagi pengguna yang memerlukannya.
+
+## Gaya visual dan morphism
+- **Glassmorphism:** Gaya permukaan separa telus dengan background blur, border nipis dan lapisan visual.
+- **Neumorphism / Soft UI:** Gaya permukaan timbul atau tenggelam melalui pasangan bayang cerah dan gelap.
+- **Skeuomorphism:** Gaya yang meniru rupa, tekstur atau affordance objek fizikal.
+- **Claymorphism:** Gaya bentuk gebu dan bulat dengan bayang berlapis seperti objek tanah liat.
+- **Liquid Glass:** Bahan antaramuka dinamik Apple yang menggunakan transparency, refraction, reflection, lensing dan motion; berkaitan rupa kaca tetapi bukan sinonim tepat Glassmorphism.
+- **Morphism-style UI:** Label umum tidak formal bagi perbincangan gaya yang menekankan ilusi material, surface, depth atau bentuk. Ia bukan satu standard tunggal.
