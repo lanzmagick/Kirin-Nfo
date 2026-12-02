@@ -1,5 +1,8 @@
-# Economics Basics
+# Asas Ekonomi dan Pasaran
 
-Subfolder ini menghimpunkan rujukan tentang permintaan, penawaran, kos peluang, pasaran, inflasi dan dasar ekonomi.
+Kos peluang, permintaan, penawaran, keanjalan, KDNK, inflasi dan dasar.
 
-Panduan induk: [Economics dan Finance](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Asas Ekonomi dan Pasaran](Asas%20ekonomi%20dan%20pasaran.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
