@@ -99,6 +99,7 @@ Status ini bukan pengesahan bahawa sesuatu kod atau konfigurasi sudah diuji.
 | Project specification dan acceptance criteria | Ada | Tambah contoh lengkap bagi app, plugin, VPK, website dan theme. |
 | Repository audit | Ada | Uji checklist pada beberapa repo sebenar dan perhalusi. |
 | Project context dan handoff | Ada | Gunakan PROJECT_CONTEXT.md dalam setiap repo projek baharu. |
+| Pembangunan produk digital dengan AI | Ada sebagai panduan | Tambah contoh workflow sebenar untuk app, website, Blogger, AI coding agent, design-to-code dan semakan source export. |
 | Decision log dan known issues | Ada | Tambah template changelog ringkas dan issue linking. |
 | Risk/dependency/compatibility register | Ada | Tambah license review, SBOM dan dependency update policy. |
 | QA dan regression | Ada | Tambah automation evidence dan standard pass/fail gate. |
