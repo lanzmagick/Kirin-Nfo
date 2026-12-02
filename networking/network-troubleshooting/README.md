@@ -1,12 +1,8 @@
-# Network Troubleshooting
+# Diagnosis Masalah Rangkaian
 
-Subfolder ini menghimpunkan rujukan tentang connectivity checks, packet capture, latency, packet loss, MTU and layered diagnosis.
+Pemeriksaan IP, route, DNS, port, latency, packet capture dan firewall.
 
-## Skop
-- Connectivity checks.
-- Packet capture.
-- Latency.
-- Packet loss.
-- MTU and layered diagnosis.
+## Panduan utama
+- [Diagnosis Masalah Rangkaian](Diagnosis%20masalah%20rangkaian.md)
 
-Panduan induk: [Networking](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
