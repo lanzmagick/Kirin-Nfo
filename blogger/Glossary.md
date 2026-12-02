@@ -1,0 +1,21 @@
+# Kamus Blogger Theme Development
+
+- **Blogger:** Platform penerbitan blog Google.
+- **Theme:** Fail template yang menentukan rupa dan struktur halaman blog.
+- **Theme XML:** Dokumen XML yang mengandungi markup, CSS, JavaScript dan tag template Blogger.
+- **b:section:** Elemen yang menentukan kawasan layout untuk widget.
+- **b:widget:** Komponen layout yang boleh diurus dalam Blogger Layout editor.
+- **b:includable:** Blok markup bernama yang boleh digunakan semula dalam widget.
+- **b:include:** Arahan memasukkan includable.
+- **b:if:** Tag condition untuk memilih markup berdasarkan expression.
+- **b:loop:** Tag yang mengulang markup bagi item dalam senarai.
+- **b:skin:** Bahagian tema yang menyimpan CSS tema.
+- **data tag:** Tag seperti data:blog.title yang mencetak data Blogger ke halaman.
+- **expr attribute:** Attribute yang nilainya dikira oleh expression Blogger.
+- **Widget ID:** Pengenal unik widget; perubahan ID boleh mengakibatkan widget lama perlu dicipta semula.
+- **PageType:** Maklumat jenis halaman seperti index, archive atau item.
+- **Layout editor:** Antara muka Blogger untuk menambah, mengalih dan mengubah widget.
+- **CDATA:** Bahagian XML yang membolehkan teks seperti CSS disimpan tanpa diparse sebagai markup XML.
+- **Canonical URL:** URL pilihan bagi sesuatu halaman apabila terdapat beberapa URL yang membawa kandungan sama.
+- **Structured Data:** Markup mesin-baca yang menerangkan jenis kandungan pada halaman.
+- **Theme backup:** Salinan fail XML tema untuk pemulihan.
