@@ -85,7 +85,6 @@ Status ini bukan pengesahan bahawa sesuatu kod atau konfigurasi sudah diuji.
 | Morphism-style UI | Ada | Tambah contoh design system gabungan, variasi glass surfaces dan component recipes lintas Android/web/Blogger. |
 | Glassmorphism dan Liquid Glass | Ada | Bezakan CSS glassmorphism daripada bahan sistem Liquid Glass; uji contrast, fallback dan performance sebenar. |
 | Neumorphism, Skeuomorphism dan Claymorphism | Ada sebagai rujukan | Tambah contoh component, theme tokens dan bila gaya ini patut dielakkan. |
-| Neumorphism, Skeuomorphism dan Claymorphism | Ada sebagai rujukan | Tambah contoh component, theme tokens dan bila gaya ini patut dielakkan.
 
 ## 6. Project Engineering dan AI Handoff
 
