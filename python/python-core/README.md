@@ -1,13 +1,8 @@
-# Python Core
+# Panduan Bahasa Python
 
-Subfolder ini menghimpunkan rujukan tentang syntax, types, collections, functions, classes, exceptions dan modules.
+Sintaks, jenis data, collection, fungsi, exception dan virtual environment.
 
-## Skop
-- Syntax.
-- Types.
-- Collections.
-- Functions.
-- Classes.
-- Exceptions dan modules.
+## Panduan utama
+- [Panduan Bahasa Python](Panduan%20bahasa%20Python.md)
 
-Panduan induk: [Python](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
