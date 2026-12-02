@@ -84,6 +84,9 @@ Status ini bukan pengesahan bahawa sesuatu kod atau konfigurasi sudah diuji.
 | Motion dan feedback | Perlu dikembangkan | Tambah motion timing, reduced motion, haptics dan non-blocking feedback. |
 | Morphism-style UI | Ada | Tambah contoh design system gabungan, variasi glass surfaces dan component recipes lintas Android/web/Blogger. |
 | Glassmorphism dan Liquid Glass | Ada | Bezakan CSS glassmorphism daripada bahan sistem Liquid Glass; uji contrast, fallback dan performance sebenar. |
+| Neumorphism, Skeuomorphism dan Claymorphism | Ada sebagai rujukan | Tambah contoh component, theme tokens dan bila gaya ini patut dielakkan. |
+| Morphism-style UI | Ada | Tambah contoh design system gabungan, variasi glass surfaces dan component recipes lintas Android/web/Blogger. |
+| Glassmorphism dan Liquid Glass | Ada | Bezakan CSS glassmorphism daripada bahan sistem Liquid Glass; uji contrast, fallback dan performance sebenar. |
 | Neumorphism, Skeuomorphism dan Claymorphism | Ada sebagai rujukan | Tambah contoh component, theme tokens dan bila gaya ini patut dielakkan.
 
 ## 6. Project Engineering dan AI Handoff
@@ -97,8 +100,6 @@ Status ini bukan pengesahan bahawa sesuatu kod atau konfigurasi sudah diuji.
 | Risk/dependency/compatibility register | Ada | Tambah license review, SBOM dan dependency update policy. |
 | QA dan regression | Ada | Tambah automation evidence dan standard pass/fail gate. |
 | Release, rollback dan provenance | Ada | Tambah contoh release manifest dengan commit, toolchain, checksum dan signature. |
-| PISM2X | Belum disahkan | Dapatkan nama penuh, URL rasmi atau contoh sebelum menyediakan panduan khusus. |
-| PMIS | Ada sebagai konsep | Tentukan sama ada benar-benar diperlukan sebagai produk atau hanya kaedah pengurusan. |
 
 ## 7. Piawaian kualiti dokumen
 
