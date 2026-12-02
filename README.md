@@ -4,24 +4,22 @@
 
 ## Kategori di root
 
-Setiap folder mewakili bidang tugas yang berbeza. Nota dan panduan khusus hendaklah diletakkan dalam kategori yang sepadan.
+| Folder | Panduan utama | Skop |
+|---|---|---|
+| [github/](github/README.md) | [Penyelenggaraan repository](github/GITHUB_REPOSITORY_MAINTENANCE.md) | GitHub, Actions, workflow, release dan keselamatan |
+| [android/](android/README.md) | [Panduan aplikasi Android](android/ANDROID_APP_GUIDE.md) | Struktur aplikasi, manifest, permission, APK/AAB dan signing |
+| [kotlin-gradle/](kotlin-gradle/README.md) | [Kotlin](kotlin-gradle/KOTLIN_LANGUAGE_GUIDE.md) · [Gradle](kotlin-gradle/GRADLE_BUILD_GUIDE.md) | Bahasa Kotlin, coroutine, dependencies dan build |
+| [discord/](discord/README.md) | [Discord Developer Guide](discord/DISCORD_DEVELOPER_GUIDE.md) | API, bot, Gateway, interactions dan voice |
+| [media-tools/](media-tools/README.md) | [Media Toolchain](media-tools/MEDIA_TOOLCHAIN_GUIDE.md) | FFmpeg, yt-dlp, aria2 dan Gallery-dl |
+| [cloudflare/](cloudflare/README.md) | [Cloudflare Workers](cloudflare/CLOUDFLARE_WORKERS_GUIDE.md) | Workers, Wrangler, D1, R2, CORS dan backend |
+| [linux/](linux/README.md) | [Linux Commands](linux/LINUX_COMMANDS_GUIDE.md) | Terminal, fail, permission, servis dan rangkaian |
+| [game-development/](game-development/README.md) | [Godot Game Development](game-development/GODOT_GAME_DEV_GUIDE.md) | Scene, node, GDScript, 3D, UI dan export |
+| [sourcemod-l4d2/](sourcemod-l4d2/README.md) | [SourceMod & SourcePawn](sourcemod-l4d2/SOURCEMOD_SOURCEPAWN_GUIDE.md) | Plugin L4D2, event, hook, timer dan debugging |
 
-| Folder | Kegunaan |
-|---|---|
-| [github/](github/README.md) | GitHub, Actions, workflow, release, keselamatan dan automasi |
-| [android/](android/README.md) | Pembangunan aplikasi Android dan pengedaran APK/AAB |
-| [kotlin-gradle/](kotlin-gradle/README.md) | Kotlin, Gradle, dependencies dan sistem binaan |
-| [discord/](discord/README.md) | Discord API, bot, voice dan library audio |
-| [media-tools/](media-tools/README.md) | FFmpeg, yt-dlp, aria2, Gallery-dl dan pemprosesan media |
-| [cloudflare/](cloudflare/README.md) | Workers, Pages, D1, R2 dan backend |
-| [linux/](linux/README.md) | Linux, terminal, server dan rangkaian |
-| [game-development/](game-development/README.md) | Godot, pembangunan game, grafik dan prestasi |
-| [sourcemod-l4d2/](sourcemod-l4d2/README.md) | SourceMod, SourcePawn dan plugin Left 4 Dead 2 |
+## Panduan GitHub tambahan
 
-## Panduan GitHub
-
-- [Indeks dokumentasi GitHub](github/README.md)
 - [Rujukan 25 pilihan Run workflow](github/WORKFLOW_OPTIONS_REFERENCE.md)
+- [Indeks semua panduan GitHub](github/README.md)
 
 ## Peraturan penyusunan
 
@@ -32,4 +30,3 @@ Setiap folder mewakili bidang tugas yang berbeza. Nota dan panduan khusus hendak
 5. Sertakan sumber rasmi, contoh dan nota versi apabila sesuai.
 6. Jangan campurkan rahsia, token, kata laluan atau data peribadi dalam dokumentasi.
 7. Dokumen rujukan tidak bermaksud sesuatu konfigurasi telah diaktifkan dalam projek.
-
