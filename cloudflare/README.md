@@ -16,3 +16,7 @@ Workers, Pages, D1, R2, bindings, environment, migration SQL, API design, backup
 - Gunakan secrets untuk credential.
 - CORS bukan pengganti authentication.
 - Uji migration dan prosedur backup sebelum production.
+
+## Kamus istilah
+
+- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
