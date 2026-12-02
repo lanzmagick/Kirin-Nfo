@@ -72,5 +72,22 @@ Kamus induk untuk istilah yang digunakan merentas bidang pembangunan perisian. I
 - **VOD (Video on Demand):** Kandungan video yang telah tersedia untuk dimainkan mengikut permintaan.
 - **Webhook:** Endpoint yang menerima pemberitahuan automatik apabila peristiwa berlaku.
 
+## Istilah bidang lain
+- **Accessibility:** Keupayaan produk digunakan oleh orang dengan pelbagai keperluan dan cara interaksi.
+- **ADC:** Analog-to-Digital Converter; menukar isyarat analog kepada nilai digital.
+- **CSS:** Cascading Style Sheets; bahasa gaya untuk dokumen web.
+- **DataFrame:** Struktur data dua dimensi yang mempunyai baris dan lajur.
+- **Database normalization:** Kaedah menyusun jadual untuk mengurangkan pengulangan dan anomali.
+- **GPIO:** General Purpose Input/Output; pin yang boleh dikawal oleh microcontroller.
+- **HTML:** HyperText Markup Language; bahasa markup untuk struktur halaman web.
+- **JavaScript:** Bahasa pengaturcaraan untuk web dan persekitaran runtime lain.
+- **Machine learning:** Kaedah membina model yang mempelajari corak daripada data.
+- **Microcontroller:** Komputer kecil yang mengawal input dan output elektronik.
+- **SQL:** Structured Query Language; bahasa untuk mengurus data relational.
+- **Statistics:** Bidang yang menganalisis data, variasi dan inferens.
+- **Typography:** Pemilihan dan susunan huruf untuk komunikasi visual.
+- **UX:** User Experience; pengalaman keseluruhan menggunakan produk.
+- **UI:** User Interface; permukaan interaksi antara pengguna dan produk.
+
 ## Cara menambah istilah
 Gunakan format **Istilah:** maksud ringkas, kegunaan dan contoh jika membantu. Letakkan istilah khusus bidang dalam kamus folder masing-masing dan istilah umum di sini.
