@@ -21,3 +21,12 @@
 - **aria2:** Pengurus muat turun yang menyokong pelbagai sambungan dan protokol.
 - **FFmpeg:** Suite alat untuk membaca, menukar, menapis dan menggabungkan media.
 - **Hardware acceleration:** Penggunaan GPU atau perkakasan khusus untuk mempercepat pemprosesan.
+
+## Istilah yt-dlp
+- **Format ID:** Pengenal format tertentu yang diberikan extractor yt-dlp untuk satu media.
+- **Format selector:** Ungkapan yang menentukan stream mana dipilih untuk dimuat turun.
+- **bestvideo:** Selector untuk format video terbaik; boleh jadi video sahaja atau format yang mempunyai video.
+- **bestaudio:** Selector untuk format audio terbaik.
+- **Output template:** Corak nama fail yang menggunakan metadata seperti tajuk, ID dan extension.
+- **Post-processing:** Kerja selepas muat turun seperti merge, extract audio atau remux.
+- **Merge output format:** Container sasaran untuk menggabungkan stream audio dan video.
