@@ -4,7 +4,7 @@ Folder ini mengumpulkan rujukan pembangunan game, terutama menggunakan Godot.
 
 ## Panduan
 
-- [Godot Game Development Guide](GODOT_GAME_DEV_GUIDE.md) — project, scene, node, GDScript, UI, physics, prestasi 3D dan export Android.
+- [Godot Game Development Guide](Godot%20game%20dev%20guide.md) — project, scene, node, GDScript, UI, physics, prestasi 3D dan export Android.
 
 ## Skop
 
@@ -19,7 +19,7 @@ Game architecture, 2D/3D, asset pipeline, animation, input, UI, physics, profili
 
 ## Kamus istilah
 
-- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+- [Kamus istilah](Glossary.md) — definisi ringkas istilah teknikal bidang ini.
 ## Subfolder
 
 - [Godot Basics](godot-basics/README.md) — scene, node dan GDScript.
