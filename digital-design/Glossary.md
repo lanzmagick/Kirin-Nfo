@@ -2,16 +2,27 @@
 
 - **UX:** User Experience; pengalaman keseluruhan ketika menggunakan produk.
 - **UI:** User Interface; elemen yang digunakan untuk berinteraksi dengan produk.
+- **User Research:** Kaedah mengumpul bukti tentang matlamat, konteks, tingkah laku dan masalah pengguna.
+- **Information Architecture (IA):** Cara kandungan dan fungsi dikelompokkan, dilabel serta dihubungkan supaya mudah dicari.
+- **User Flow:** Urutan langkah yang diambil pengguna untuk menyelesaikan tugasan.
 - **Wireframe:** Lakaran struktur dan hierarki kandungan.
 - **Prototype:** Model interaktif untuk menguji aliran dan idea.
-- **Design System:** Set komponen, token dan panduan reka bentuk yang konsisten.
-- **Grid:** Struktur penjajaran untuk menyusun kandungan.
+- **Design System:** Set foundation, tokens, komponen, corak dan panduan reka bentuk yang konsisten.
+- **Design Token:** Nilai reka bentuk bernama seperti warna semantic, spacing, typography atau radius.
+- **Component Library:** Koleksi komponen yang mempunyai API, variant, state dan aturan penggunaan.
+- **Handoff:** Penyerahan design, aset, behavior, responsive rules dan acceptance criteria kepada developer.
+- **Usability:** Tahap mudah sesuatu produk digunakan untuk mencapai tujuan.
+- **Usability Testing:** Pemerhatian pengguna ketika menyelesaikan tugasan untuk mencari halangan atau kesilapan.
+- **Accessibility:** Reka bentuk yang membolehkan pengguna dengan keperluan dan cara interaksi berbeza menggunakan produk.
+- **WCAG:** Web Content Accessibility Guidelines; panduan aksesibiliti kandungan web.
+- **Affordance:** Petunjuk visual tentang cara elemen boleh digunakan.
 - **Visual Hierarchy:** Susunan visual yang menunjukkan keutamaan maklumat.
 - **Contrast:** Perbezaan visual antara elemen, contohnya teks dan latar.
 - **Typography:** Pemilihan dan susunan huruf.
 - **Kerning:** Pelarasan ruang antara pasangan huruf.
 - **Leading:** Jarak menegak antara baris teks.
 - **Color Palette:** Set warna yang digunakan dalam sistem reka bentuk.
-- **Affordance:** Petunjuk visual tentang cara elemen boleh digunakan.
-- **Usability:** Tahap mudah sesuatu produk digunakan untuk mencapai tujuan.
-- **WCAG:** Web Content Accessibility Guidelines.
+- **Semantic Color:** Warna bernama berdasarkan fungsi seperti primary, surface, success atau danger, bukan sekadar nilai hex.
+- **Responsive Design:** Reka bentuk yang menyesuaikan layout dengan ruang dan keadaan paparan.
+- **Adaptive Layout:** Susun atur yang memilih komposisi sesuai berdasarkan ruang atau ciri platform.
+- **Reduced Motion:** Pilihan mengurangkan atau mematikan pergerakan bagi pengguna yang memerlukannya.
