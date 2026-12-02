@@ -1,14 +1,8 @@
-# JavaScript
+# Panduan asas JavaScript
 
-Subfolder ini menghimpunkan rujukan tentang jenis nilai, function, module, DOM, event, Promise, async/await dan browser APIs.
+Jenis data, fungsi, DOM, event, Promise, async/await dan keselamatan browser.
 
-## Skop
-- Jenis nilai.
-- Function.
-- Module.
-- DOM.
-- Event.
-- Promise.
-- Async/await dan browser APIs.
+## Panduan utama
+- [Panduan asas JavaScript](Panduan%20asas%20javascript.md)
 
-Panduan induk: [Web Development](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
