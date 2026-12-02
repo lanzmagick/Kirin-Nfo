@@ -1,6 +1,6 @@
 # Workflow Deployment GitHub Pages
 
-Panduan ini menerangkan deployment laman statik melalui GitHub Actions. Aliran asas ialah checkout source, bina output site, upload Pages artifact dan deploy ke environment GitHub Pages.
+Panduan ini menerangkan deployment laman statik melalui GitHub Actions. Aliran asas ialah checkout source, bina output site dalam folder khusus, upload Pages artifact dan deploy ke environment GitHub Pages.
 
 ## 1. Tetapkan publishing source
 
@@ -14,7 +14,7 @@ GitHub Pages tidak secara automatik memautkan sebarang workflow yang wujud kepad
 
 ## 2. Workflow contoh untuk site statik
 
-Contoh ini sesuai untuk HTML/CSS/JS biasa yang siap di dalam root repository. Untuk Jekyll atau generator lain, tambah langkah build dan tukar path artifact kepada output yang betul.
+Contoh ini menganggap kandungan yang hendak diterbitkan disusun dalam folder `site/`. Untuk Jekyll atau generator lain, bina ke direktori output seperti `_site/` dan tukar path artifact. Jangan upload keseluruhan root repository jika ia mengandungi source, fail kerja, dokumentasi atau konfigurasi yang tidak dimaksudkan untuk umum.
 
 ~~~yaml
 name: Publish GitHub Pages
@@ -46,7 +46,7 @@ jobs:
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:
-          path: '.'
+          path: 'site'
 
   deploy:
     if: github.event_name != 'pull_request'
@@ -64,7 +64,7 @@ jobs:
         uses: actions/deploy-pages@v4
 ~~~
 
-Untuk projek sebenar, jangan upload keseluruhan repository jika mengandungi fail source, konfigurasi atau bahan yang tidak patut diterbitkan. Bina direktori output khusus seperti `dist/` dan upload direktori tersebut.
+Untuk projek sebenar, bina direktori output khusus seperti `site/`, `dist/` atau `_site/` dan upload direktori itu sahaja. Pastikan direktori mengandungi `index.html` pada root output.
 
 ## 3. Pisahkan build dan deploy
 
