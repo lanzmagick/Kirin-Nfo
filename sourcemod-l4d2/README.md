@@ -16,3 +16,7 @@ SourceMod, SourcePawn, Metamod:Source, SDKTools, SDKHooks, Left4DHooks, Multi-Co
 - Validasi client dan entity sebelum digunakan.
 - Bersihkan timer, hook dan handle.
 - Uji pada server pembangunan sebelum server awam.
+
+## Kamus istilah
+
+- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
