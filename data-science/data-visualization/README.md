@@ -1,11 +1,8 @@
-# Data Visualization
+# Visualisasi Data dan Carta
 
-Subfolder ini menghimpunkan rujukan tentang chart selection, visual encoding, dashboard design, annotations and data storytelling.
+Carta, label, skala, warna, dashboard dan storytelling.
 
-## Skop
-- Chart selection.
-- Visual encoding.
-- Dashboard design.
-- Annotations and data storytelling.
+## Panduan utama
+- [Visualisasi Data dan Carta](Visualisasi%20data%20dan%20carta.md)
 
-Panduan induk: [Data Science](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
