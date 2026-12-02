@@ -1,89 +1,87 @@
-# GitHub Actions — Workflow Dispatch Options Reference
+# Rujukan 25 Pilihan GitHub Actions (workflow_dispatch)
 
-This document is a planning reference for the 25-input limit supported by GitHub Actions `workflow_dispatch`.
+Dokumen ini menerangkan had dan idea input untuk butang **Run workflow** dalam GitHub Actions. Ia ialah rujukan perancangan, bukan bukti bahawa semua pilihan sudah dipasang dalam mana-mana workflow.
 
-It documents possible manual build controls. It does **not** mean all 25 inputs are already implemented in a workflow. Each input must be declared under `on.workflow_dispatch.inputs` and connected to a real build/release step before it has any effect.
+## Jenis input yang disokong
 
-## GitHub input types
-
-| Type | Purpose |
+| Jenis | Kegunaan |
 |---|---|
-| `choice` | Dropdown with predefined options |
-| `boolean` | True/false toggle |
-| `string` | Free-text input |
-| `number` | Numeric input |
-| `environment` | Select a GitHub Environment |
+| `choice` | Menu lungsur dengan pilihan yang ditetapkan |
+| `boolean` | Pilihan hidup/mati (benar/palsu) |
+| `string` | Ruangan teks bebas |
+| `number` | Nilai nombor |
+| `environment` | Pilih GitHub Environment yang telah disediakan |
 
-GitHub allows up to **25 top-level inputs** for a `workflow_dispatch` event. The limit counts input fields, not the number of options inside a dropdown.
+GitHub membenarkan sehingga **25 input peringkat atas** untuk satu acara `workflow_dispatch`. Had ini mengira bilangan medan input, bukannya jumlah pilihan dalam menu lungsur.
 
-## Proposed 25 inputs
+## Cadangan 25 input untuk binaan Android
 
-The following is a catalogue of possible controls for an Android APK/AAB build. Enable only controls that the project and its Gradle configuration actually support.
+Aktifkan hanya input yang benar-benar disokong oleh projek dan konfigurasi Gradle.
 
-### A. Build configuration
+### A. Tetapan binaan
 
-| # | Suggested input ID | Display name | Type | Example choices / meaning |
+| # | ID input cadangan | Nama paparan | Jenis | Fungsi / contoh |
 |---:|---|---|---|---|
-| 1 | `build_mode` | Build Mode | `choice` | Full Build, Quick Build, Rebuild |
-| 2 | `abi` | ABI Architecture | `choice` | Universal, arm64-v8a, armeabi-v7a, x86_64, All |
-| 3 | `build_variant` | Build Variant | `choice` | Project-defined variants only, e.g. standard/debug |
-| 4 | `build_flavor` | Build Flavor | `choice` | Project-defined product flavors only |
-| 5 | `output_format` | Output Format | `choice` | APK, AAB, Both |
-| 6 | `build_type` | Build Type | `choice` | Debug, Release |
+| 1 | `build_mode` | Mod Binaan | `choice` | Binaan Penuh, Binaan Pantas, Bina Semula |
+| 2 | `abi` | Seni Bina ABI | `choice` | Universal, arm64-v8a, armeabi-v7a, x86_64, Semua |
+| 3 | `build_variant` | Varian Binaan | `choice` | Varian yang memang wujud dalam projek |
+| 4 | `build_flavor` | Flavor Binaan | `choice` | Product flavor yang memang ditakrifkan dalam Gradle |
+| 5 | `output_format` | Format Keluaran | `choice` | APK, AAB, Kedua-duanya |
+| 6 | `build_type` | Jenis Binaan | `choice` | Debug, Release |
 
-### B. Version and release
+### B. Versi dan keluaran
 
-| # | Suggested input ID | Display name | Type | Example choices / meaning |
+| # | ID input cadangan | Nama paparan | Jenis | Fungsi / contoh |
 |---:|---|---|---|---|
-| 7 | `version_mode` | Version Mode | `choice` | Read from version.kt, Manual |
-| 8 | `custom_version` | Custom Version | `string` | Optional version name when Manual is selected |
-| 9 | `version_code` | Version Code | `number` | Optional positive integer; validate before use |
-| 10 | `release_channel` | Release Channel | `choice` | Dev Pre-release, Stable Release, Build Only |
-| 11 | `release_tag` | Release Tag | `string` | Optional tag override; validate tag format |
-| 12 | `release_notes_mode` | Release Notes Mode | `choice` | Automatic Changelog, Manual Notes |
-| 13 | `custom_release_notes` | Custom Release Notes | `string` | Optional notes when Manual Notes is selected |
+| 7 | `version_mode` | Mod Versi | `choice` | Ambil daripada version.kt, Manual |
+| 8 | `custom_version` | Versi Tersuai | `string` | Nama versi apabila mod Manual dipilih |
+| 9 | `version_code` | Kod Versi | `number` | Nombor positif; perlu disahkan |
+| 10 | `release_channel` | Saluran Keluaran | `choice` | Prakeluaran Dev, Keluaran Stabil, Binaan Sahaja |
+| 11 | `release_tag` | Tag Keluaran | `string` | Tag pilihan; sahkan format sebelum digunakan |
+| 12 | `release_notes_mode` | Mod Nota Keluaran | `choice` | Changelog Automatik, Nota Manual |
+| 13 | `custom_release_notes` | Nota Keluaran Tersuai | `string` | Digunakan apabila Nota Manual dipilih |
 
-### C. Build options
+### C. Pilihan binaan
 
-| # | Suggested input ID | Display name | Type | Meaning |
+| # | ID input cadangan | Nama paparan | Jenis | Fungsi |
 |---:|---|---|---|---|
-| 14 | `clean_build` | Clean Build | `boolean` | Run the Gradle clean task before building |
-| 15 | `use_build_cache` | Use Build Cache | `boolean` | Enable or disable supported Gradle build caching |
-| 16 | `refresh_dependencies` | Refresh Dependencies | `boolean` | Add Gradle dependency refresh only when needed |
-| 17 | `enable_minify` | Enable R8 / Minify | `boolean` | Apply the project's supported minification setting |
-| 18 | `enable_resource_shrinking` | Enable Resource Shrinking | `boolean` | Shrink resources where supported and compatible |
-| 19 | `generate_mapping` | Generate Mapping Files | `boolean` | Preserve/upload R8 mapping output when minification is enabled |
+| 14 | `clean_build` | Binaan Bersih | `boolean` | Jalankan tugas Gradle clean sebelum binaan |
+| 15 | `use_build_cache` | Gunakan Cache Binaan | `boolean` | Hidupkan atau matikan cache Gradle yang disokong |
+| 16 | `refresh_dependencies` | Muat Semula Kebergantungan | `boolean` | Muat semula dependency apabila diperlukan |
+| 17 | `enable_minify` | Aktifkan R8 / Minify | `boolean` | Gunakan tetapan pengecilan kod yang disokong projek |
+| 18 | `enable_resource_shrinking` | Kecilkan Resource | `boolean` | Buang resource tidak digunakan jika serasi |
+| 19 | `generate_mapping` | Jana Fail Mapping | `boolean` | Simpan fail mapping R8 apabila minify digunakan |
 
-### D. Testing and advanced
+### D. Ujian dan tetapan lanjutan
 
-| # | Suggested input ID | Display name | Type | Meaning |
+| # | ID input cadangan | Nama paparan | Jenis | Fungsi |
 |---:|---|---|---|---|
-| 20 | `run_unit_tests` | Run Unit Tests | `boolean` | Run the project's applicable unit-test tasks |
-| 21 | `run_lint` | Run Lint Check | `boolean` | Run Android lint or the configured lint task |
-| 22 | `logging_level` | Build Logging Level | `choice` | Quiet, Error, Warning, Info, Debug |
-| 23 | `gradle_parallel` | Gradle Parallel Build | `boolean` | Enable parallel execution where safe |
-| 24 | `gradle_workers` | Gradle Worker Count | `number` | Optional worker limit; validate against runner resources |
-| 25 | `github_environment` | GitHub Environment | `environment` | Select a configured GitHub Environment, if the repository uses one |
+| 20 | `run_unit_tests` | Jalankan Ujian Unit | `boolean` | Jalankan ujian unit yang tersedia |
+| 21 | `run_lint` | Jalankan Semakan Lint | `boolean` | Semak masalah kod menggunakan tugas lint projek |
+| 22 | `logging_level` | Tahap Log Binaan | `choice` | Senyap, Ralat, Amaran, Info, Nyahpepijat |
+| 23 | `gradle_parallel` | Binaan Gradle Selari | `boolean` | Benarkan tugas berjalan selari jika selamat |
+| 24 | `gradle_workers` | Bilangan Worker Gradle | `number` | Had worker; sahkan mengikut sumber runner |
+| 25 | `github_environment` | GitHub Environment | `environment` | Pilih environment yang telah dikonfigurasi |
 
-## Implementation notes
+## Panduan pelaksanaan
 
-1. **Do not add unsupported build variants or flavors.** The choices must match the actual Gradle project configuration.
-2. **Avoid conflicting release paths.** Stable releases should have explicit safeguards; a manual build should not accidentally publish a stable release.
-3. **Keep versioning consistent.** If the project uses `version.kt` as its source of truth, automatic mode should read that file. Manual overrides should be validated and should not silently rewrite the version file.
-4. **Use conditional inputs.** For example, custom version is relevant only when Version Mode is Manual, and custom notes are relevant only when Release Notes Mode is Manual.
-5. **Validate all user input.** Treat free-text values as untrusted. Validate version strings, tags, worker counts, and release notes before passing them to shell commands or release actions.
-6. **Secrets are not ordinary workflow inputs.** Store signing keys, passwords, tokens, and other credentials in GitHub Secrets or protected Environments. Never expose them as plain-text dispatch inputs.
-7. **An Environment input is optional.** It is useful only when the repository has configured GitHub Environments and needs their protection rules or environment-scoped secrets.
-8. **The input count is a maximum, not a target.** Prefer a smaller, clear set of controls over a crowded Run workflow form.
+1. Jangan masukkan varian atau flavor yang tidak wujud dalam konfigurasi Gradle.
+2. Asingkan laluan prakeluaran dan stabil. Binaan manual tidak patut menerbitkan keluaran stabil secara tidak sengaja.
+3. Jika `version.kt` ialah sumber versi utama, mod automatik perlu membaca fail itu. Versi manual mesti disahkan dan tidak boleh mengubah fail versi secara senyap.
+4. Gunakan input bersyarat. Contohnya, versi tersuai hanya relevan apabila Mod Versi ialah Manual.
+5. Anggap semua teks input sebagai data tidak dipercayai. Sahkan versi, tag, bilangan worker dan nota sebelum digunakan dalam arahan shell atau tindakan release.
+6. **Jangan masukkan rahsia sebagai input biasa.** Kunci tandatangan, kata laluan dan token mesti disimpan dalam GitHub Secrets atau Environment yang dilindungi.
+7. Input Environment hanya berguna jika repository telah menyediakan GitHub Environments.
+8. Had 25 ialah had maksimum, bukannya sasaran. Pilih medan yang benar-benar berguna supaya borang Run workflow tidak terlalu sesak.
 
-## Minimal workflow syntax example
+## Contoh YAML ringkas
 
 ```yaml
 on:
   workflow_dispatch:
     inputs:
       abi:
-        description: "Target ABI"
+        description: "Seni bina sasaran"
         type: choice
         required: true
         default: "arm64-v8a"
@@ -93,22 +91,22 @@ on:
           - armeabi-v7a
           - x86_64
       clean_build:
-        description: "Run a clean build"
+        description: "Jalankan binaan bersih"
         type: boolean
         required: false
         default: false
       custom_version:
-        description: "Optional version override"
+        description: "Versi pilihan (jika perlu)"
         type: string
         required: false
 ```
 
-Read values in workflow steps through the `inputs` context, for example `${{ inputs.abi }}` and `${{ inputs.clean_build }}`.
+Dalam langkah workflow, nilai boleh dibaca melalui konteks `inputs`, contohnya `${{ inputs.abi }}` dan `${{ inputs.clean_build }}`.
 
-## Official documentation
+## Dokumentasi rasmi
 
-- [GitHub Actions: Workflow syntax — on.workflow_dispatch.inputs](https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions#onworkflow_dispatchinputs)
-- [GitHub Actions: Manually running a workflow](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow)
+- [Sintaks workflow — workflow_dispatch inputs](https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions#onworkflow_dispatchinputs)
+- [Menjalankan workflow secara manual](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow)
 
 ---
-This is a reference document only. No workflow files are changed by adding this document.
+**Status:** Dokumen rujukan sahaja. Menambah dokumen ini tidak mengubah mana-mana fail workflow.
