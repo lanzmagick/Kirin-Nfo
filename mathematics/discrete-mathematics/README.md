@@ -1,13 +1,8 @@
-# Discrete Mathematics
+# Matematik Diskret dan Graph Theory
 
-Subfolder ini menghimpunkan rujukan tentang logic, graph theory, sets, relations, combinatorics, recurrence and algorithm complexity.
+Set, relation, graph, tree, combinatorics dan Big O.
 
-## Skop
-- Logic.
-- Graph theory.
-- Sets.
-- Relations.
-- Combinatorics.
-- Recurrence and algorithm complexity.
+## Panduan utama
+- [Matematik Diskret dan Graph Theory](Matematik%20diskret%20dan%20graph%20theory.md)
 
-Panduan induk: [Mathematics](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
