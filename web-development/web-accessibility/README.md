@@ -1,12 +1,8 @@
-# Web Accessibility
+# Panduan Web Accessibility
 
-Subfolder ini menghimpunkan rujukan tentang WCAG, semantic controls, keyboard navigation, contrast, labels dan screen reader.
+HTML semantik, keyboard, borang, screen reader, kontras dan WCAG 2.2.
 
-## Skop
-- WCAG.
-- Semantic controls.
-- Keyboard navigation.
-- Contrast.
-- Labels dan screen reader.
+## Panduan utama
+- [Panduan Web Accessibility](Panduan%20web%20accessibility.md)
 
-Panduan induk: [Web Development](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
