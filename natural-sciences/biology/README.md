@@ -1,5 +1,8 @@
-# Biology
+# Asas Biologi dan Kehidupan
 
-Subfolder ini menghimpunkan rujukan tentang sel, genetik, evolusi, ekologi, organisma dan fisiologi asas.
+Sel, DNA, metabolisme, evolusi, ekologi dan kaedah saintifik.
 
-Panduan induk: [Natural Sciences](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Asas Biologi dan Kehidupan](Asas%20biologi%20dan%20kehidupan.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
