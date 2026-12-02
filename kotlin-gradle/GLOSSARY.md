@@ -19,3 +19,13 @@
 - **Wrapper:** Skrip dan versi Gradle projek untuk build konsisten.
 - **KSP:** Kotlin Symbol Processing untuk memproses simbol Kotlin ketika build.
 - **KAPT:** Kotlin Annotation Processing Tool.
+
+## Istilah dependency management
+- **Version catalog:** Fail berpusat seperti libs.versions.toml yang menyimpan alias plugin dan library.
+- **BOM (Bill of Materials):** Pakej metadata dependency yang menyelaraskan versi beberapa library.
+- **Dependency constraint:** Syarat versi untuk modul dependency tanpa menambah dependency itu sendiri.
+- **Dependency resolution:** Proses Gradle memilih dan memuat turun versi dependency yang diperlukan.
+- **Transitive dependency:** Library yang dibawa masuk oleh dependency lain.
+- **Dependency locking:** Mekanisme merekod versi yang telah diselesaikan supaya build lebih konsisten.
+- **Repository (Gradle):** Sumber tempat Gradle mencari plugin dan artifact library.
+- **Variant-aware resolution:** Pemilihan artifact berdasarkan atribut seperti platform, build type dan target.
