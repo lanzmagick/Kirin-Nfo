@@ -9,6 +9,6 @@ Subfolder untuk konfigurasi dan automasi build.
 - Build cache, configuration cache dan troubleshooting.
 
 ## Panduan terperinci
-- [Dependency Management](GRADLE_DEPENDENCY_MANAGEMENT.md) — repository, version catalog, dependency scopes, BOM, constraints, locking dan diagnosis graph.
+- [Dependency Management](Gradle%20dependency%20management.md) — repository, version catalog, dependency scopes, BOM, constraints, locking dan diagnosis graph.
 
-Istilah: [Kamus Kotlin & Gradle](../GLOSSARY.md). Indeks: [Kotlin & Gradle](../README.md).
+Istilah: [Kamus Kotlin & Gradle](../Glossary.md). Indeks: [Kotlin & Gradle](../README.md).
