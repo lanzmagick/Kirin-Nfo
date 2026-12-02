@@ -1,19 +1,19 @@
 # Kotlin & Gradle
 
-Folder ini mengumpulkan nota, panduan, contoh konfigurasi dan penyelesaian masalah berkaitan **Kotlin & Gradle**.
+Folder ini mengumpulkan rujukan bahasa Kotlin dan sistem binaan Gradle.
 
-## Skop rujukan
+## Panduan
 
-Rujukan bahasa Kotlin dan sistem binaan Gradle: Kotlin DSL, build.gradle, version catalog, dependencies, plugins, tasks, build variants, product flavors, versioning dan troubleshooting binaan.
+- [Kotlin Language Guide](KOTLIN_LANGUAGE_GUIDE.md) — pemboleh ubah, null safety, fungsi, koleksi, data class dan coroutine.
+- [Gradle Build Guide](GRADLE_BUILD_GUIDE.md) — fail konfigurasi, plugin, dependency, variants, tasks dan troubleshooting.
 
-## Susunan kandungan
+## Skop
 
-- Simpan setiap topik besar dalam fail Markdown berasingan.
-- Gunakan Bahasa Melayu untuk penerangan; kekalkan nama API, command, class dan istilah teknikal asal.
-- Sertakan contoh yang boleh diuji dan nyatakan versi alat/perisian jika ia penting.
-- Bezakan contoh umum dengan konfigurasi yang benar-benar digunakan dalam projek.
-- Jangan simpan token, kata laluan, keystore atau data peribadi di sini.
+Kotlin/JVM, Kotlin Android, coroutines, Gradle Kotlin DSL, version catalog, Android Gradle Plugin, build types, product flavors dan pengurusan dependency.
 
-## Nota
+## Prinsip
 
-Panduan khusus akan ditambah mengikut keperluan. Folder ini menjadi tempat rujukan, bukan konfigurasi yang akan dijalankan secara automatik.
+- Semak keserasian JDK, Gradle dan AGP sebelum menaik taraf.
+- Gunakan Gradle Wrapper projek.
+- Elakkan dependency bertindih dan versi yang tidak diketahui sumbernya.
+- Uji task yang digunakan dalam workflow sebenar.
