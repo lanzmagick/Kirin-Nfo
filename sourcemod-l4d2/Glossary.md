@@ -24,6 +24,11 @@
 - **Witch:** Infected khas yang biasanya pasif sehingga diganggu.
 - **Compile error:** Ralat yang menghalang SourcePawn daripada dikompil.
 - **Runtime error:** Ralat ketika plugin sedang berjalan.
+- **In-game UX:** Cara pemain memahami, memilih dan menerima maklum balas melalui menu, chat, hint atau HUD plugin.
+- **Menu:** Antara muka pilihan interaktif yang disediakan SourceMod untuk client.
+- **Panel:** Antara muka teks/pilihan ringkas yang dipaparkan kepada client.
+- **HUD:** Paparan status sementara pada skrin permainan.
+- **Localization:** Pemisahan teks pemain daripada kod supaya plugin boleh menggunakan bahasa berlainan.
 
 ## Istilah event dan hook
 - **HookEvent:** Fungsi SourceMod untuk mendaftarkan callback bagi game event.
