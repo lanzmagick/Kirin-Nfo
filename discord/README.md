@@ -4,7 +4,7 @@ Folder ini mengumpulkan rujukan Discord API, bot dan sistem audio.
 
 ## Panduan
 
-- [Discord Developer Guide](DISCORD_DEVELOPER_GUIDE.md) — Application, Bot, Gateway, intents, slash commands, interactions, rate limits, voice dan keselamatan.
+- [Discord Developer Guide](Discord%20developer%20guide.md) — Application, Bot, Gateway, intents, slash commands, interactions, rate limits, voice dan keselamatan.
 
 ## Skop
 
@@ -19,7 +19,7 @@ Discord REST API, Gateway, OAuth2, permission, bot lifecycle, voice connection, 
 
 ## Kamus istilah
 
-- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+- [Kamus istilah](Glossary.md) — definisi ringkas istilah teknikal bidang ini.
 ## Subfolder
 
 - [Bot API](bot-api/README.md) — REST, Gateway dan interactions.
