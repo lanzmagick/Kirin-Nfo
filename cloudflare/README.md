@@ -1,19 +1,18 @@
 # Cloudflare & Backend
 
-Folder ini mengumpulkan nota, panduan, contoh konfigurasi dan penyelesaian masalah berkaitan **Cloudflare & Backend**.
+Folder ini mengumpulkan rujukan backend dan perkhidmatan Cloudflare.
 
-## Skop rujukan
+## Panduan
 
-Rujukan Cloudflare Workers, Pages, D1, R2, bindings, environment variables, wrangler, deployment, API backend, CORS, authentication, database dan backup.
+- [Cloudflare Workers Guide](CLOUDFLARE_WORKERS_GUIDE.md) — Worker, Wrangler, D1, R2, CORS, authentication dan deployment.
 
-## Susunan kandungan
+## Skop
 
-- Simpan setiap topik besar dalam fail Markdown berasingan.
-- Gunakan Bahasa Melayu untuk penerangan; kekalkan nama API, command, class dan istilah teknikal asal.
-- Sertakan contoh yang boleh diuji dan nyatakan versi alat/perisian jika ia penting.
-- Bezakan contoh umum dengan konfigurasi yang benar-benar digunakan dalam projek.
-- Jangan simpan token, kata laluan, keystore atau data peribadi di sini.
+Workers, Pages, D1, R2, bindings, environment, migration SQL, API design, backup dan keselamatan backend.
 
-## Nota
+## Prinsip
 
-Panduan khusus akan ditambah mengikut keperluan. Folder ini menjadi tempat rujukan, bukan konfigurasi yang akan dijalankan secara automatik.
+- Asingkan resource development dan production.
+- Gunakan secrets untuk credential.
+- CORS bukan pengganti authentication.
+- Uji migration dan prosedur backup sebelum production.
