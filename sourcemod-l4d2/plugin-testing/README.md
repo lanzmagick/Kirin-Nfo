@@ -2,11 +2,7 @@
 
 Subfolder ini merangkumi proses compile, test server, log, compatibility, regression dan pengurusan release fail plugin.
 
-## Skop
-- spcomp dan include dependency.
-- Dedicated test server dan map test.
-- Client disconnect, map transition dan entity lifetime.
-- Error log, native error dan plugin status.
-- Regression test matrix dan release packaging.
+## Panduan utama
+- [Proses compile test dan diagnosis plugin](Proses%20compile%20test%20dan%20diagnosis%20plugin.md) — toolchain, command server, runtime error, test matrix dan release.
 
 Panduan induk: [SourceMod L4D2](../README.md). Kamus: [Glossary](../Glossary.md).
