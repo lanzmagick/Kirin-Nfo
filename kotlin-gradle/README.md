@@ -4,8 +4,8 @@ Folder ini mengumpulkan rujukan bahasa Kotlin dan sistem binaan Gradle.
 
 ## Panduan
 
-- [Kotlin Language Guide](KOTLIN_LANGUAGE_GUIDE.md) — pemboleh ubah, null safety, fungsi, koleksi, data class dan coroutine.
-- [Gradle Build Guide](GRADLE_BUILD_GUIDE.md) — fail konfigurasi, plugin, dependency, variants, tasks dan troubleshooting.
+- [Kotlin Language Guide](Kotlin%20language%20guide.md) — pemboleh ubah, null safety, fungsi, koleksi, data class dan coroutine.
+- [Gradle Build Guide](Gradle%20build%20guide.md) — fail konfigurasi, plugin, dependency, variants, tasks dan troubleshooting.
 
 ## Skop
 
@@ -20,7 +20,7 @@ Kotlin/JVM, Kotlin Android, coroutines, Gradle Kotlin DSL, version catalog, Andr
 
 ## Kamus istilah
 
-- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+- [Kamus istilah](Glossary.md) — definisi ringkas istilah teknikal bidang ini.
 ## Subfolder
 
 - [Kotlin](kotlin/README.md) — bahasa dan sintaks Kotlin.
