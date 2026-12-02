@@ -16,3 +16,7 @@ Linux shell, package manager, filesystem, process, service, logs, networking, SS
 - Elakkan permission terlalu terbuka seperti `777`.
 - Backup konfigurasi sebelum mengubah server.
 - Jangan tampal private key atau credential dalam dokumentasi.
+
+## Kamus istilah
+
+- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
