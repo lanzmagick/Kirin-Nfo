@@ -1,5 +1,8 @@
-# Personal Finance
+# Pengurusan Kewangan Peribadi
 
-Subfolder ini menghimpunkan rujukan tentang bajet, aliran tunai, simpanan kecemasan, hutang, insurans dan perancangan kewangan.
+Aliran tunai, bajet, dana kecemasan, hutang, perlindungan dan scam.
 
-Panduan induk: [Economics dan Finance](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Pengurusan Kewangan Peribadi](Pengurusan%20kewangan%20peribadi.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
