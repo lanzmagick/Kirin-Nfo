@@ -1,0 +1,24 @@
+# Kamus Game Development
+
+- **Engine:** Perisian teras yang menyediakan sistem untuk membina permainan.
+- **Scene:** Unit kandungan permainan yang boleh mengandungi objek dan hierarki.
+- **Node:** Komponen asas dalam hierarki scene Godot.
+- **Scene tree:** Struktur hubungan parent-child antara node.
+- **GDScript:** Bahasa skrip utama Godot yang sintaksnya mirip Python.
+- **Signal:** Mekanisme komunikasi event antara node.
+- **PackedScene:** Scene Godot yang disimpan sebagai aset dan boleh di-instantiate.
+- **Instantiate:** Menghasilkan instance objek atau scene daripada definisi.
+- **Delta time:** Tempoh masa antara dua frame.
+- **Frame time:** Masa yang digunakan untuk menghasilkan satu frame.
+- **FPS:** Bilangan frame yang dipaparkan setiap saat.
+- **Physics tick:** Kitaran kemas kini fizik yang biasanya tetap.
+- **Collision shape:** Bentuk untuk mengesan perlanggaran.
+- **Rigid body:** Badan fizik yang bergerak mengikut simulasi.
+- **Character controller:** Logik kawalan watak dan perlanggaran.
+- **Shader:** Program kecil untuk mengawal pemprosesan grafik.
+- **Material:** Tetapan permukaan seperti warna, tekstur dan pantulan.
+- **Texture:** Imej yang digunakan pada permukaan atau elemen visual.
+- **LOD:** Level of Detail; model ringkas digunakan pada jarak jauh.
+- **Occlusion culling:** Mengelakkan objek tersembunyi daripada dirender.
+- **Draw call:** Arahan render untuk menghantar geometri atau bahan kepada GPU.
+- **Export preset:** Konfigurasi sasaran eksport permainan.
