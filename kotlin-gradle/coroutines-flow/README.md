@@ -8,4 +8,7 @@ Subfolder untuk kerja asynchronous Kotlin.
 - Flow, StateFlow dan SharedFlow.
 - Cancellation, exception handling dan lifecycle integration.
 
+## Panduan terperinci
+- [Kotlin Coroutines dan Flow Secara Praktikal](COROUTINES_FLOW_PRACTICAL.md) — scope, dispatcher, pembatalan, exception, Flow dan operator penting.
+
 Istilah: [Kamus Kotlin](../GLOSSARY.md). Indeks: [Kotlin & Gradle](../README.md).
