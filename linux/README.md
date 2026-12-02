@@ -20,3 +20,7 @@ Linux shell, package manager, filesystem, process, service, logs, networking, SS
 ## Kamus istilah
 
 - [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+## Subfolder
+
+- [Commands](commands/README.md) — arahan terminal dan shell.
+- [Server & Networking](server-networking/README.md) — servis, SSH dan rangkaian.
