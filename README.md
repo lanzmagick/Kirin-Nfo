@@ -36,6 +36,7 @@
 | [languages-writing/](languages-writing/README.md) | [Languages dan Writing](languages-writing/README.md) | Bahasa, penulisan akademik dan penterjemahan |
 | [environment-agriculture/](environment-agriculture/README.md) | [Environment dan Agriculture](environment-agriculture/README.md) | Ekologi, iklim, tanah dan pertanian |
 | [blogger/](blogger/README.md) | [Blogger Theme Development](blogger/README.md) | Template XML, widget, layout, SEO dan prestasi Blogger |
+| [project-engineering/](project-engineering/README.md) | [Project Engineering](project-engineering/README.md) | Spesifikasi, ujian, bug report, release dan rollback |
 
 ## Panduan projek yang boleh dibina semula
 
