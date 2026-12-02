@@ -9,6 +9,6 @@ Subfolder untuk pemprosesan audio/video.
 - Streaming, hardware acceleration dan diagnosis protocol.
 
 ## Panduan terperinci
-- [FFmpeg: Stream Mapping, Codec dan Diagnosis](FFMPEG_STREAM_MAPPING.md) — pemilihan stream, audio/video, remux, transcode dan ralat protocol.
+- [FFmpeg: Stream Mapping, Codec dan Diagnosis](Ffmpeg%20stream%20mapping.md) — pemilihan stream, audio/video, remux, transcode dan ralat protocol.
 
-Istilah: [Kamus Media Tools](../GLOSSARY.md). Indeks: [Media Tools](../README.md).
+Istilah: [Kamus Media Tools](../Glossary.md). Indeks: [Media Tools](../README.md).
