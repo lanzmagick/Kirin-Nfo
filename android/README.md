@@ -1,19 +1,18 @@
 # Android
 
-Folder ini mengumpulkan nota, panduan, contoh konfigurasi dan penyelesaian masalah berkaitan **Android**.
+Folder ini mengumpulkan nota dan panduan pembangunan aplikasi Android.
+
+## Panduan
+
+- [Panduan Asas Pembangunan Aplikasi Android](ANDROID_APP_GUIDE.md) — struktur projek, SDK, Manifest, permission, build APK/AAB, signing, ujian dan troubleshooting.
 
 ## Skop rujukan
 
-Maklumat pembangunan aplikasi Android: struktur projek, Android SDK, manifest, permissions, komponen aplikasi, build APK/AAB, signing, debugging dan penerbitan aplikasi.
+Android SDK, komponen aplikasi, lifecycle, storage, networking, testing, debugging, APK/AAB dan pengedaran.
 
-## Susunan kandungan
+## Prinsip
 
-- Simpan setiap topik besar dalam fail Markdown berasingan.
-- Gunakan Bahasa Melayu untuk penerangan; kekalkan nama API, command, class dan istilah teknikal asal.
-- Sertakan contoh yang boleh diuji dan nyatakan versi alat/perisian jika ia penting.
-- Bezakan contoh umum dengan konfigurasi yang benar-benar digunakan dalam projek.
-- Jangan simpan token, kata laluan, keystore atau data peribadi di sini.
-
-## Nota
-
-Panduan khusus akan ditambah mengikut keperluan. Folder ini menjadi tempat rujukan, bukan konfigurasi yang akan dijalankan secara automatik.
+- Gunakan Bahasa Melayu untuk penerangan; kekalkan nama API dan istilah teknikal.
+- Nyatakan versi SDK/JDK/AGP apabila ia mempengaruhi arahan.
+- Jangan masukkan token, kata laluan atau keystore ke repository.
+- Bezakan contoh dokumentasi daripada konfigurasi projek sebenar.
