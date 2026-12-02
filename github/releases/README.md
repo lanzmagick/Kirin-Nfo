@@ -9,6 +9,6 @@ Subfolder ini khusus untuk versi, tag dan pengedaran fail keluaran.
 - Automasi penerbitan dan semakan sebelum release.
 
 ## Panduan terperinci
-- [Release Tags dan Assets](GITHUB_RELEASE_TAGS_ASSETS.md) — tag, prerelease/stable, GitHub CLI, APK assets, checksum dan checklist.
+- [Release Tags dan Assets](Github%20release%20tags%20assets.md) — tag, prerelease/stable, GitHub CLI, APK assets, checksum dan checklist.
 
-Istilah: [Kamus GitHub](../GLOSSARY.md). Panduan induk: [GitHub](../README.md).
+Istilah: [Kamus GitHub](../Glossary.md). Panduan induk: [GitHub](../README.md).
