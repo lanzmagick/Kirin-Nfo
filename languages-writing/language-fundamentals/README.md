@@ -1,5 +1,8 @@
-# Language Fundamentals
+# Asas Bahasa dan Tatabahasa
 
-Subfolder ini menghimpunkan rujukan tentang fonetik, fonologi, morfologi, sintaks, semantik dan tatabahasa.
+Fonetik, fonologi, morfologi, sintaks, semantik, pragmatik dan pembelajaran bahasa.
 
-Panduan induk: [Languages dan Writing](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Asas Bahasa dan Tatabahasa](Asas%20bahasa%20dan%20tatabahasa.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
