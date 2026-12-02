@@ -9,6 +9,6 @@ Subfolder untuk perkhidmatan penyimpanan data.
 - Backup, restore, retention dan data validation.
 
 ## Panduan terperinci
-- [D1 Migration dan R2 Storage](D1_R2_MIGRATION_AND_STORAGE.md) — binding, prepared statement, migration local/remote, object key, authorization dan backup.
+- [D1 Migration dan R2 Storage](D1%20r2%20migration%20and%20storage.md) — binding, prepared statement, migration local/remote, object key, authorization dan backup.
 
-Istilah: [Kamus Cloudflare](../GLOSSARY.md). Indeks: [Cloudflare](../README.md).
+Istilah: [Kamus Cloudflare](../Glossary.md). Indeks: [Cloudflare](../README.md).
