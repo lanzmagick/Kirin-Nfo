@@ -1,12 +1,8 @@
-# Office Documents
+# Pengurusan Dokumen dan PDF
 
-Subfolder ini menghimpunkan rujukan tentang document structure, styles, page layout, presentations, PDF export and file compatibility.
+Struktur, styles, template, DOCX, ODT, PDF, export dan semakan.
 
-## Skop
-- Document structure.
-- Styles.
-- Page layout.
-- Presentations.
-- PDF export and file compatibility.
+## Panduan utama
+- [Pengurusan Dokumen dan PDF](Pengurusan%20dokumen%20dan%20PDF.md)
 
-Panduan induk: [Productivity](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
