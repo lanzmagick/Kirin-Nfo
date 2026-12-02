@@ -32,3 +32,7 @@ Folder ini menyimpan panduan GitHub dalam **Bahasa Melayu** untuk mengurus repos
 - Contoh perlu disesuaikan dengan projek.
 - Gunakan permission minimum untuk workflow.
 - Jalankan ujian sebelum merge dan release.
+
+## Kamus istilah
+
+- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
