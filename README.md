@@ -35,6 +35,11 @@
 | [economics-finance/](economics-finance/README.md) | [Economics dan Finance](economics-finance/README.md) | Ekonomi, kewangan peribadi dan literasi pelaburan |
 | [languages-writing/](languages-writing/README.md) | [Languages dan Writing](languages-writing/README.md) | Bahasa, penulisan akademik dan penterjemahan |
 | [environment-agriculture/](environment-agriculture/README.md) | [Environment dan Agriculture](environment-agriculture/README.md) | Ekologi, iklim, tanah dan pertanian |
+| [blogger/](blogger/README.md) | [Blogger Theme Development](blogger/README.md) | Template XML, widget, layout, SEO dan prestasi Blogger |
+
+## Panduan projek yang boleh dibina semula
+
+Bahagian khusus untuk kerja praktikal seperti aplikasi Android, plugin SourceMod, addon VPK, GitHub Pages dan tema Blogger disusun bersama seni bina, struktur fail, konfigurasi, ujian, troubleshooting serta proses release. Gunakan panduan ini sebagai checklist sebelum membina atau mengubah repository.
 
 ## Bidang rujukan umum
 
