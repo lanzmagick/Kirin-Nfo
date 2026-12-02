@@ -37,7 +37,7 @@
 |---|---|---|
 | [digital-design/](digital-design/README.md) | [UI/UX dan Digital Design](digital-design/README.md) | User research, design system, UI, UX, grafik dan typography |
 | [blogger/](blogger/README.md) | [Blogger Theme Development](blogger/README.md) | Template XML, widget, layout, SEO dan prestasi Blogger |
-| [project-engineering/](project-engineering/README.md) | [Project Engineering](project-engineering/README.md) | Spesifikasi, PMIS, audit, ujian, AI handoff dan release |
+| [project-engineering/](project-engineering/README.md) | [Project Engineering](project-engineering/README.md) | Spesifikasi, audit, ujian, AI handoff dan release |
 | [productivity/](productivity/README.md) | [Productivity](productivity/README.md) | Dokumen, spreadsheet dan pengurusan pengetahuan |
 | [languages-writing/](languages-writing/README.md) | [Languages dan Writing](languages-writing/README.md) | Bahasa, penulisan akademik dan penterjemahan |
 
