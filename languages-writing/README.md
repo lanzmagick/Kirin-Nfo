@@ -2,10 +2,14 @@
 
 Rujukan bahasa, tatabahasa, penulisan akademik, penyelidikan dan penterjemahan.
 
-## Subfolder
+<details>
+<summary>Subfolder Languages dan Writing</summary>
+
 - [Language Fundamentals](language-fundamentals/README.md) — tatabahasa, fonetik, morfologi dan sintaks.
 - [Academic Writing](academic-writing/README.md) — struktur esei, hujah, penyelidikan dan citation.
 - [Translation](translation/README.md) — kesetaraan makna, konteks budaya, istilah dan semakan terjemahan.
+
+</details>
 
 ## Kamus dan sumber
 - [Glossary](Glossary.md)
