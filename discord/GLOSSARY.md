@@ -1,0 +1,22 @@
+# Kamus Discord
+
+- **Application:** Rekod aplikasi Discord yang menjadi asas bot atau integrasi.
+- **Bot:** Akaun automatik yang dikawal melalui Discord API.
+- **Bot token:** Rahsia untuk mengesahkan bot; jangan kongsi atau commit ke repo.
+- **Gateway:** Sambungan WebSocket untuk menerima event masa nyata.
+- **Intent:** Kategori event Gateway yang diminta aplikasi.
+- **Interaction:** Tindakan pengguna seperti slash command, button atau select menu.
+- **Slash command:** Arahan bermula dengan garis miring yang didaftarkan pada Discord.
+- **Guild:** Istilah API untuk server Discord.
+- **Channel:** Ruang teks, suara atau kategori dalam server.
+- **Snowflake:** Format ID unik Discord yang mengandungi maklumat masa.
+- **OAuth2:** Protokol kebenaran untuk memberi akses terhad tanpa berkongsi kata laluan.
+- **Rate limit:** Had kadar permintaan API dalam tempoh tertentu.
+- **Voice state:** Maklumat keadaan pengguna dalam voice channel.
+- **Voice Gateway:** Sambungan untuk rundingan dan pengurusan sesi suara.
+- **Opus:** Codec audio yang lazim digunakan untuk suara Discord.
+- **FFmpeg:** Alat pemprosesan audio/video untuk pipeline bot.
+- **Shard:** Bahagian sambungan Gateway untuk bot berskala besar.
+- **Webhook:** Endpoint untuk menghantar mesej atau notifikasi tanpa Gateway penuh.
+- **Permission integer:** Nilai bitfield yang mewakili kebenaran Discord.
+- **Privileged intent:** Intent yang memerlukan pengaktifan atau kelulusan khas.
