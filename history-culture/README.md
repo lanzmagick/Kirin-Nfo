@@ -2,10 +2,14 @@
 
 Rujukan sejarah manusia, masyarakat, tamadun dan warisan budaya dengan penekanan pada konteks serta sumber primer.
 
-## Subfolder
+<details>
+<summary>Subfolder History dan Culture</summary>
+
 - [World History](world-history/README.md) — garis masa, peradaban, perdagangan dan perubahan dunia.
 - [Southeast Asia History](southeast-asia-history/README.md) — kerajaan, perdagangan, kolonialisme dan pembentukan negara rantau.
 - [Cultural Heritage](cultural-heritage/README.md) — tapak warisan, artifak, tradisi dan pemuliharaan.
+
+</details>
 
 ## Kamus dan sumber
 - [Glossary](Glossary.md)
