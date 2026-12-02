@@ -1,12 +1,8 @@
-# Scripting dan Automation
+# Automasi Python dan Fail
 
-Subfolder ini menghimpunkan rujukan tentang file processing, pathlib, subprocess, HTTP clients, CLI arguments dan task automation.
+pathlib, CSV, subprocess, HTTP, logging dan operasi fail yang selamat.
 
-## Skop
-- File processing.
-- Pathlib.
-- Subprocess.
-- HTTP clients.
-- CLI arguments dan task automation.
+## Panduan utama
+- [Automasi Python dan Fail](Automasi%20Python%20dan%20fail.md)
 
-Panduan induk: [Python](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
