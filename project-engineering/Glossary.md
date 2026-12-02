@@ -21,7 +21,5 @@
 - **Reproducible Build:** Build yang boleh dihasilkan semula dengan input dan persekitaran yang dikawal.
 - **Risk Register:** Rekod risiko, kebarangkalian, impak, mitigasi dan pemilik tindakan.
 - **Compatibility Matrix:** Jadual platform, versi dan konfigurasi yang benar-benar disokong atau diuji.
-- **PMIS:** Project Management Information System; sistem untuk merekod dan memantau maklumat projek seperti tugas, jadual, risiko, keputusan dan laporan.
 - **AI Handoff:** Penyerahan konteks projek yang membolehkan manusia atau AI menyambung kerja dengan sumber kebenaran dan status yang jelas.
 - **Project Context:** Dokumen ringkas yang menerangkan identiti, struktur, branch, versi, dependency, peraturan dan keadaan projek semasa.
-- **PISM2X:** Istilah yang belum dikenal pasti dengan yakin. Jangan anggap ia PMIS atau nama framework tertentu; rujuk nota istilah belum disahkan sehingga nama penuh atau sumber rasmi diketahui.
