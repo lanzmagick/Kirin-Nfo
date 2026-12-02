@@ -31,3 +31,25 @@
 - **Lifecycle-aware collection:** Pengumpulan Flow yang mengambil kira lifecycle skrin supaya kerja UI tidak berjalan tanpa keperluan.
 - **SavedStateHandle:** Mekanisme ViewModel untuk menyimpan state kecil yang boleh dipulihkan selepas process recreation.
 - **Navigation route:** Identiti destinasi yang digunakan untuk berpindah antara skrin.
+
+## Istilah seni bina dan data
+- **UI layer:** Lapisan yang memaparkan state dan menerima tindakan pengguna.
+- **Data layer:** Lapisan yang menyediakan data melalui repository dan data source.
+- **Domain layer:** Lapisan pilihan untuk use case atau peraturan perniagaan yang dikongsi.
+- **UDF (Unidirectional Data Flow):** Corak data mengalir ke UI dan tindakan dihantar kembali kepada pemilik state.
+- **Repository:** Abstraksi yang menggabungkan satu atau lebih data source.
+- **Data source:** Sumber seperti database, API, fail atau cache.
+- **Offline-first:** Reka bentuk yang membolehkan UI bergantung pada data local dan menyelaras dengan remote.
+- **Migration:** Perubahan schema database daripada versi lama kepada versi baharu.
+- **Room:** Library Android untuk database SQLite dengan pemeriksaan query ketika compile.
+- **DataStore:** Library untuk menyimpan preference atau object kecil secara asynchronous.
+- **Dependency injection:** Kaedah membekalkan dependency dari luar kelas yang menggunakannya.
+
+## Istilah testing dan performance
+- **Unit test:** Ujian unit logik kecil secara terasing.
+- **Instrumented test:** Ujian yang berjalan pada Android device/emulator.
+- **UI test:** Ujian interaksi paparan dan navigation.
+- **Macrobenchmark:** Ujian prestasi aliran aplikasi yang lebih besar seperti startup dan scrolling.
+- **Baseline Profile:** Senarai kod penting untuk membantu runtime mengoptimumkan laluan yang kerap digunakan.
+- **Jank:** Frame yang lambat atau tidak konsisten sehingga paparan terasa tersekat.
+- **StrictMode:** Alat developer untuk mengesan operasi tertentu yang tidak sesuai seperti disk/network access pada main thread.
