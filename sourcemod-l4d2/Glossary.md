@@ -33,3 +33,21 @@
 - **Callback:** Fungsi yang dipanggil apabila event atau hook tertentu berlaku.
 - **UserID:** Pengenal pemain yang digunakan game event; perlu ditukar kepada client index sebelum memanggil native client.
 - **EntRef:** Rujukan entity berasaskan serial yang membantu mengelakkan penggunaan entity index lama selepas entity diganti.
+
+## Istilah plugin engineering
+- **OnPluginStart:** Forward yang dipanggil apabila plugin selesai diinisialisasi dan external reference yang diketahui telah diselesaikan.
+- **OnPluginEnd:** Forward ketika plugin hendak ditanggalkan.
+- **AutoExecConfig:** Native untuk menentukan config file yang dilaksanakan selepas plugin dimuatkan.
+- **spcomp:** Compiler SourcePawn yang menghasilkan fail .smx.
+- **.smx:** Fail plugin yang dimuatkan oleh SourceMod.
+- **Resource cleanup:** Proses menghentikan timer, menanggalkan hook dan melepaskan handle.
+- **Map transition:** Peralihan daripada satu map kepada map lain, yang boleh menukar lifetime entity dan state map.
+
+## Istilah VPK dan addon
+- **VPK (Valve Pak):** Format arkib untuk membungkus kandungan permainan Source Engine.
+- **addoninfo.txt:** Fail KeyValues yang menyediakan metadata addon.
+- **addonSteamAppID:** Medan metadata untuk mengenal pasti permainan sasaran addon.
+- **VPK tool:** Utiliti untuk membuat, membaca atau mengekstrak VPK.
+- **Addon root:** Direktori asas yang mengandungi addoninfo.txt dan direktori aset.
+- **.vpk:** Fail arkib add-on; bukan plugin SourceMod.
+- **Authoring Tools:** Tool rasmi/berkaitan game untuk membina dan menerbitkan kandungan.
