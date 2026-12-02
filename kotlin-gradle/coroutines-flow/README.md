@@ -9,6 +9,6 @@ Subfolder untuk kerja asynchronous Kotlin.
 - Cancellation, exception handling dan lifecycle integration.
 
 ## Panduan terperinci
-- [Kotlin Coroutines dan Flow Secara Praktikal](COROUTINES_FLOW_PRACTICAL.md) — scope, dispatcher, pembatalan, exception, Flow dan operator penting.
+- [Kotlin Coroutines dan Flow Secara Praktikal](Coroutines%20flow%20practical.md) — scope, dispatcher, pembatalan, exception, Flow dan operator penting.
 
-Istilah: [Kamus Kotlin](../GLOSSARY.md). Indeks: [Kotlin & Gradle](../README.md).
+Istilah: [Kamus Kotlin](../Glossary.md). Indeks: [Kotlin & Gradle](../README.md).
