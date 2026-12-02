@@ -9,6 +9,6 @@ Subfolder untuk konsep penghantaran media.
 - Audio/video pipeline dan keserasian codec.
 
 ## Panduan terperinci
-- [HLS, DASH dan FFmpeg](HLS_DASH_STREAMING_PIPELINE.md) — manifest, segment, ABR, VOD/live dan contoh muxing.
+- [HLS, DASH dan FFmpeg](Hls%20dash%20streaming%20pipeline.md) — manifest, segment, ABR, VOD/live dan contoh muxing.
 
-Istilah: [Kamus Media Tools](../GLOSSARY.md). Indeks: [Media Tools](../README.md).
+Istilah: [Kamus Media Tools](../Glossary.md). Indeks: [Media Tools](../README.md).
