@@ -24,3 +24,12 @@
 - **Witch:** Infected khas yang biasanya pasif sehingga diganggu.
 - **Compile error:** Ralat yang menghalang SourcePawn daripada dikompil.
 - **Runtime error:** Ralat ketika plugin sedang berjalan.
+
+## Istilah event dan hook
+- **HookEvent:** Fungsi SourceMod untuk mendaftarkan callback bagi game event.
+- **EventHookMode:** Mod callback event seperti Pre atau Post.
+- **SDKHook:** API untuk memasang hook pada entity bagi callback yang disokong.
+- **SDKUnhook:** Fungsi menanggalkan SDKHook yang dipasang.
+- **Callback:** Fungsi yang dipanggil apabila event atau hook tertentu berlaku.
+- **UserID:** Pengenal pemain yang digunakan game event; perlu ditukar kepada client index sebelum memanggil native client.
+- **EntRef:** Rujukan entity berasaskan serial yang membantu mengelakkan penggunaan entity index lama selepas entity diganti.
