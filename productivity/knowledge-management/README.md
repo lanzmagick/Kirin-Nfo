@@ -1,13 +1,8 @@
-# Knowledge Management
+# Sistem Nota dan Knowledge Base
 
-Subfolder ini menghimpunkan rujukan tentang note systems, taxonomies, metadata, search, version history, retention and backup.
+Taxonomy, tag, metadata, sumber, version history, carian dan backup.
 
-## Skop
-- Note systems.
-- Taxonomies.
-- Metadata.
-- Search.
-- Version history.
-- Retention and backup.
+## Panduan utama
+- [Sistem Nota dan Knowledge Base](Sistem%20nota%20dan%20knowledge%20base.md)
 
-Panduan induk: [Productivity](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
