@@ -4,7 +4,7 @@ Folder ini mengumpulkan rujukan plugin server L4D2.
 
 ## Panduan
 
-- [SourceMod & SourcePawn Guide](SOURCEMOD_SOURCEPAWN_GUIDE.md) — struktur plugin, SourcePawn, event, hook, client/entity validation, timer dan debugging.
+- [SourceMod & SourcePawn Guide](Sourcemod%20sourcepawn%20guide.md) — struktur plugin, SourcePawn, event, hook, client/entity validation, timer dan debugging.
 
 ## Skop
 
@@ -19,7 +19,7 @@ SourceMod, SourcePawn, Metamod:Source, SDKTools, SDKHooks, Left4DHooks, Multi-Co
 
 ## Kamus istilah
 
-- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+- [Kamus istilah](Glossary.md) — definisi ringkas istilah teknikal bidang ini.
 ## Subfolder
 
 - [SourcePawn](sourcepawn/README.md) — bahasa dan struktur plugin.
