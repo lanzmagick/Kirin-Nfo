@@ -4,7 +4,7 @@ Folder ini mengumpulkan nota dan panduan pembangunan aplikasi Android.
 
 ## Panduan
 
-- [Panduan Asas Pembangunan Aplikasi Android](ANDROID_APP_GUIDE.md) — struktur projek, SDK, Manifest, permission, build APK/AAB, signing, ujian dan troubleshooting.
+- [Panduan Asas Pembangunan Aplikasi Android](Android%20app%20guide.md) — struktur projek, SDK, Manifest, permission, build APK/AAB, signing, ujian dan troubleshooting.
 
 ## Skop rujukan
 
@@ -19,7 +19,7 @@ Android SDK, komponen aplikasi, lifecycle, storage, networking, testing, debuggi
 
 ## Kamus istilah
 
-- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+- [Kamus istilah](Glossary.md) — definisi ringkas istilah teknikal bidang ini.
 ## Subfolder
 
 - [Fundamentals](fundamentals/README.md) — asas platform dan komponen Android.
