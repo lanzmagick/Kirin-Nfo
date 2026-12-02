@@ -20,3 +20,8 @@ SourceMod, SourcePawn, Metamod:Source, SDKTools, SDKHooks, Left4DHooks, Multi-Co
 ## Kamus istilah
 
 - [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+## Subfolder
+
+- [SourcePawn](sourcepawn/README.md) — bahasa dan struktur plugin.
+- [L4D2 Events & Hooks](l4d2-events-hooks/README.md) — event dan hook permainan.
+- [Admin Commands](admin-commands/README.md) — command, ConVar dan access control.
