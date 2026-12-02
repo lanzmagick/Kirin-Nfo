@@ -1,14 +1,8 @@
-# SQL
+# Asas SQL dan Query
 
-Subfolder ini menghimpunkan rujukan tentang SELECT, WHERE, JOIN, GROUP BY, subquery, INSERT, UPDATE dan DELETE.
+SELECT, WHERE, JOIN, aggregate, INSERT, UPDATE dan query selamat.
 
-## Skop
-- SELECT.
-- WHERE.
-- JOIN.
-- GROUP BY.
-- Subquery.
-- INSERT.
-- UPDATE dan DELETE.
+## Panduan utama
+- [Asas SQL dan Query](Asas%20SQL%20dan%20query.md)
 
-Panduan induk: [Databases](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
