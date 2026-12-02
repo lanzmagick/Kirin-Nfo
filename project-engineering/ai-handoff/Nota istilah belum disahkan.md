@@ -1,21 +1,27 @@
-# Nota Istilah Belum Disahkan
+# Nota Istilah dan Pembetulan Konteks
 
-## PISM2X
+## PISM2X — maksud yang dimaksudkan
 
-Istilah PISM2X daripada arahan kerja belum dapat dipadankan dengan yakin kepada framework, standard, product atau kaedah UI/UX tertentu.
+Pembetulan daripada pengguna: apabila menyebut "PISM2X", maksudnya ialah kumpulan **gaya visual UI berasaskan morphism**, contohnya Glassmorphism — bukannya PMIS (*Project Management Information System*).
 
-Carian istilah tepat tidak memberikan rujukan teknikal yang boleh mengesahkan maksudnya. Terdapat istilah berdekatan seperti PMIS (Project Management Information System), tetapi ia tidak boleh dianggap sama dengan PISM2X tanpa pengesahan.
+Untuk penulisan teknikal, gunakan nama gaya yang tepat dan jangan label kategori ini sebagai standard rasmi. "PISM2X" ialah shorthand/perkataan yang digunakan dalam perbualan, bukan nama spesifikasi UI yang disahkan.
+
+### Rujukan utama
+- [Panduan Gaya UI Morphism](../../digital-design/ui-ux/Panduan%20gaya%20ui%20morphism.md)
+- [Kamus Digital Design](../../digital-design/Glossary.md)
+
+### Gaya yang perlu dikenali
+
+- Glassmorphism
+- Neumorphism / Soft UI
+- Skeuomorphism
+- Claymorphism
+- Liquid Glass — bahan UI sistem Apple yang berkaitan dari segi rupa tetapi berbeza daripada Glassmorphism biasa.
 
 ### Peraturan penggunaan
 
-- Jangan bina API, template, folder atau architecture berdasarkan andaian bahawa PISM2X bermaksud PMIS.
-- Jangan masukkan definisi rekaan ke glossary.
-- Kekalkan istilah asal dalam nota ini sehingga nama penuh, pautan rasmi atau contoh penggunaannya diketahui.
-- Jika PISM2X ialah nama produk/framework, rekod vendor, versi dan dokumentasi rasmi apabila dikenal pasti.
-
-### Status
-
-- Status: unresolved
-- Exact technical meaning: unknown
-- Nearby term: PMIS (not confirmed as equivalent)
-- Safe action: keep UI/UX references platform-neutral and do not label them PISM2X.
+1. Apabila pengguna meminta "PISM2X", rujuk gaya UI morphism dan minta contoh khusus hanya jika jenis style yang dimaksudkan masih tidak jelas.
+2. Jangan tafsirkan istilah itu sebagai PMIS.
+3. Jangan gabungkan semua gaya dalam satu skrin tanpa sistem reka bentuk yang konsisten.
+4. Pilih style mengikut tujuan produk, readability, accessibility dan prestasi.
+5. Bezakan gaya konseptual umum daripada API/bahan platform yang rasmi.
