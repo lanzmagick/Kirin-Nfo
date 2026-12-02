@@ -26,8 +26,29 @@
 - **Responsive Design:** Reka bentuk yang menyesuaikan layout dengan ruang dan keadaan paparan.
 - **Adaptive Layout:** Susun atur yang memilih komposisi sesuai berdasarkan ruang atau ciri platform.
 - **Reduced Motion:** Pilihan mengurangkan atau mematikan pergerakan bagi pengguna yang memerlukannya.
+- **Microinteraction:** Respons kecil UI terhadap tindakan pengguna, contohnya button press, toggle, icon morph atau checkmark.
+- **Motion Design:** Perancangan gerakan untuk menyampaikan hierarchy, hubungan dan perubahan state UI.
+- **Easing:** Corak perubahan kelajuan animasi, contohnya ease-out, ease-in-out atau spring.
+- **Shared Element Transition:** Animasi yang menghubungkan objek yang sama antara dua skrin.
+- **Parallax:** Gerakan layer pada kelajuan berbeza untuk menghasilkan ilusi kedalaman.
+- **Skeleton Loading:** Placeholder yang menyerupai struktur content sebelum data sebenar tersedia.
+- **Shimmer:** Highlight bergerak di atas skeleton atau surface sebagai tanda content sedang dimuatkan.
+- **Progress Indicator:** Komponen visual yang menunjukkan kerja sedang berjalan atau tahap penyelesaian.
+- **Determinate Progress:** Progress dengan nilai yang boleh diukur dan ditunjukkan secara tepat.
+- **Indeterminate Progress:** Indicator yang menunjukkan kerja sedang berjalan tanpa peratus atau tempoh yang diketahui.
+- **Top Loading Bar:** Bar progress nipis yang muncul di tepi atas ketika route/page sedang dimuatkan.
+- **Stepper:** Komponen yang menunjukkan langkah-langkah dalam wizard atau proses berperingkat.
+- **Splash Screen:** Paparan awal semasa aplikasi dilancarkan; perlu menyerahkan pengguna kepada content sebenar secepat mungkin.
+- **Animated Logo / Logo Loader:** Logo yang dianimasikan sebagai identiti atau feedback semasa loading.
+- **Lottie:** Format/runtime animasi yang biasanya mengeksport motion After Effects ke JSON untuk dimainkan dalam aplikasi/web.
+- **Rive:** Tool dan runtime grafik interaktif yang menyokong state machine, input dan transition.
+- **Haptic Feedback:** Getaran ringkas yang memberi feedback fizikal terhadap tindakan UI.
+- **Bento Grid:** Layout modular yang menyusun kad pelbagai saiz dalam grid.
+- **Neobrutalism:** Gaya visual dengan border tebal, warna kontras, typography kuat dan bayang keras.
+- **Aurora / Mesh Gradient:** Background gradient organik yang menggabungkan banyak warna.
 
 ## Gaya visual dan morphism
+
 - **Glassmorphism:** Gaya permukaan separa telus dengan background blur, border nipis dan lapisan visual.
 - **Neumorphism / Soft UI:** Gaya permukaan timbul atau tenggelam melalui pasangan bayang cerah dan gelap.
 - **Skeuomorphism:** Gaya yang meniru rupa, tekstur atau affordance objek fizikal.
