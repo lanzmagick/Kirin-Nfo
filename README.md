@@ -25,6 +25,13 @@
 - [Rujukan 25 pilihan Run workflow](github/WORKFLOW_OPTIONS_REFERENCE.md)
 - [Indeks semua panduan GitHub](github/README.md)
 
+## Cara mencari panduan
+1. Pilih bidang melalui jadual kategori di atas.
+2. Buka README kategori untuk melihat topik dan subfolder.
+3. Buka README subfolder untuk senarai panduan terperinci.
+4. Gunakan kamus kategori untuk memahami istilah teknikal yang digunakan.
+5. Semak pautan dokumentasi rasmi dalam panduan sebelum menggunakan arahan atau API yang bergantung pada versi.
+
 ## Peraturan penyusunan
 
 1. Letakkan setiap maklumat dalam folder mengikut bidang tugasnya.
