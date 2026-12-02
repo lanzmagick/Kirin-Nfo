@@ -21,3 +21,15 @@
 - **Redirect:** Mengalihkan input atau output ke fail atau lokasi lain.
 - **Cron:** Penjadual tugas berasaskan masa.
 - **Symbolic link:** Pautan fail yang merujuk kepada laluan lain.
+
+## Istilah rangkaian
+- **DNS:** Sistem yang menterjemah nama domain kepada rekod seperti alamat IP.
+- **IP address:** Alamat rangkaian yang mengenal pasti interface atau endpoint.
+- **Network interface:** Adapter fizikal atau maya yang menyambungkan sistem ke rangkaian.
+- **Routing table:** Jadual yang menentukan laluan paket menuju rangkaian sasaran.
+- **Default gateway:** Router yang digunakan untuk destinasi di luar route yang lebih khusus.
+- **Socket:** Endpoint komunikasi yang dikenal pasti melalui protokol dan alamat/port.
+- **Listening socket:** Socket yang menunggu sambungan atau datagram pada port tertentu.
+- **Firewall:** Sistem peraturan yang membenarkan atau menyekat trafik rangkaian.
+- **TLS:** Protokol kriptografi untuk melindungi komunikasi seperti HTTPS.
+- **Traceroute:** Teknik mengesan laluan rangkaian melalui hop router.
