@@ -1,12 +1,8 @@
-# Typography dan Color
+# Tipografi, Warna dan Kontras
 
-Subfolder ini menghimpunkan rujukan tentang font selection, readability, type scale, color harmony, contrast and design tokens.
+Typeface, type scale, kerning, color system, contrast dan dark mode.
 
-## Skop
-- Font selection.
-- Readability.
-- Type scale.
-- Color harmony.
-- Contrast and design tokens.
+## Panduan utama
+- [Tipografi, Warna dan Kontras](Tipografi%20warna%20dan%20kontras.md)
 
-Panduan induk: [Digital Design](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
