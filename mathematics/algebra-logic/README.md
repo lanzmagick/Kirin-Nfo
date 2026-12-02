@@ -1,13 +1,8 @@
-# Algebra dan Logic
+# Algebra, Fungsi dan Logik
 
-Subfolder ini menghimpunkan rujukan tentang expressions, equations, functions, sets, propositions, truth tables and Boolean algebra.
+Persamaan, fungsi, set, proposisi, Boolean algebra dan penyelesaian masalah.
 
-## Skop
-- Expressions.
-- Equations.
-- Functions.
-- Sets.
-- Propositions.
-- Truth tables and Boolean algebra.
+## Panduan utama
+- [Algebra, Fungsi dan Logik](Algebra%20fungsi%20dan%20logik.md)
 
-Panduan induk: [Mathematics](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
