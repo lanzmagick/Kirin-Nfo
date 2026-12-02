@@ -1,13 +1,8 @@
-# Sensors dan Actuators
+# Sensor, Actuator dan Isyarat
 
-Subfolder ini menghimpunkan rujukan tentang analog and digital sensors, motors, relays, calibration, ADC, PWM and signal conditioning.
+Sensor analog/digital, ADC, filtering, motor, relay dan calibration.
 
-## Skop
-- Analog and digital sensors.
-- Motors.
-- Relays.
-- Calibration.
-- ADC.
-- PWM and signal conditioning.
+## Panduan utama
+- [Sensor, Actuator dan Isyarat](Sensor%20actuator%20dan%20isyarat.md)
 
-Panduan induk: [Electronics dan IoT](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
