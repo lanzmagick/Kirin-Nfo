@@ -46,4 +46,6 @@ UI premium datang daripada konsistensi, hierarchy yang baik, feedback pantas, ty
 
 Motion boleh digunakan pada hampir setiap perubahan penting, tetapi tidak setiap tap atau setiap screen perlu mempunyai animasi besar. Kekalkan gerakan singkat, boleh dijangka, boleh dihentikan apabila perlu dan hormati reduced motion. Jangan gunakan peratus loading palsu atau animasi untuk menyembunyikan proses yang lambat.
 
+Untuk gabungan AI dalam proses design dan pembangunan, rujuk [Panduan Pembangunan Produk Digital dengan AI](../../project-engineering/ai-handoff/Panduan%20pembangunan%20produk%20digital%20dengan%20AI.md).
+
 Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke Digital Design](../README.md).
