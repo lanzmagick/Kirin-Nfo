@@ -16,3 +16,7 @@ Discord REST API, Gateway, OAuth2, permission, bot lifecycle, voice connection, 
 - Simpan token dalam secret manager.
 - Hormati rate limits dan terma platform.
 - Tutup proses audio dan resource apabila task tamat.
+
+## Kamus istilah
+
+- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
