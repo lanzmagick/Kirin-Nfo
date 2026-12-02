@@ -81,10 +81,16 @@ Status ini bukan pengesahan bahawa sesuatu kod atau konfigurasi sudah diuji.
 | UI handoff | Ada | Tambah redline/asset specification dan interaction handoff template. |
 | Visual regression | Perlu dikembangkan | Tambah baseline policy dan cara mengelakkan false positives. |
 | Cross-platform design | Perlu dikembangkan | Sediakan mapping antara Material, web components, Blogger dan in-game menu. |
-| Motion dan feedback | Perlu dikembangkan | Tambah motion timing, reduced motion, haptics dan non-blocking feedback. |
+| Katalog gaya visual UI moden | Ada | Tambah contoh perbandingan theme dan recipe mengikut kategori app. |
 | Morphism-style UI | Ada | Tambah contoh design system gabungan, variasi glass surfaces dan component recipes lintas Android/web/Blogger. |
 | Glassmorphism dan Liquid Glass | Ada | Bezakan CSS glassmorphism daripada bahan sistem Liquid Glass; uji contrast, fallback dan performance sebenar. |
 | Neumorphism, Skeuomorphism dan Claymorphism | Ada sebagai rujukan | Tambah contoh component, theme tokens dan bila gaya ini patut dielakkan. |
+| Motion dan transisi skrin | Ada sebagai panduan | Tambah demo Android/web untuk slide, fade-through, shared element, predictive back dan scroll-linked motion. |
+| Microinteraction dan haptic | Ada sebagai panduan | Bina katalog komponen dengan state machine serta haptic mapping mengikut platform. |
+| Progress dan loading | Ada sebagai panduan | Bina demo linear, circular, segmented, stepper, skeleton, shimmer dan queue progress berdasarkan state sebenar. |
+| Animated logo dan custom loader | Ada sebagai panduan | Tambah contoh SVG, AnimatedVectorDrawable, Lottie dan Rive; semak saiz asset, license dan reduced motion. |
+| UI effects premium | Ada sebagai katalog asas | Tambah recipe untuk glow, gradient border, parallax, particles, liquid morph dan 3D tilt, kemudian ukur performance. |
+| Visual QA | Perlu dikembangkan | Tambah motion spec, accessibility review, screenshot/video capture dan ujian peranti sebenar. |
 
 ## 6. Project Engineering dan AI Handoff
 
