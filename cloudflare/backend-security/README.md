@@ -9,6 +9,6 @@ Subfolder untuk reka bentuk backend dan perlindungan servis.
 - Secrets, logging, backup dan deployment safety.
 
 ## Panduan terperinci
-- [Keselamatan API Workers](WORKERS_API_SECURITY.md) — secret, session, authorization, input validation, CORS, rate limit dan kawalan R2.
+- [Keselamatan API Workers](Workers%20api%20security.md) — secret, session, authorization, input validation, CORS, rate limit dan kawalan R2.
 
-Istilah: [Kamus Cloudflare](../GLOSSARY.md). Indeks: [Cloudflare](../README.md).
+Istilah: [Kamus Cloudflare](../Glossary.md). Indeks: [Cloudflare](../README.md).
