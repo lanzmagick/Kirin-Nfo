@@ -17,3 +17,7 @@ Kotlin/JVM, Kotlin Android, coroutines, Gradle Kotlin DSL, version catalog, Andr
 - Gunakan Gradle Wrapper projek.
 - Elakkan dependency bertindih dan versi yang tidak diketahui sumbernya.
 - Uji task yang digunakan dalam workflow sebenar.
+
+## Kamus istilah
+
+- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
