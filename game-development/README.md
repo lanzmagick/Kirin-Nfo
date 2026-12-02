@@ -20,3 +20,8 @@ Game architecture, 2D/3D, asset pipeline, animation, input, UI, physics, profili
 ## Kamus istilah
 
 - [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+## Subfolder
+
+- [Godot Basics](godot-basics/README.md) — scene, node dan GDScript.
+- [3D Graphics](3d-graphics/README.md) — rendering, material dan optimization.
+- [Gameplay Systems](gameplay-systems/README.md) — mekanik, AI dan progression.
