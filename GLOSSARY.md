@@ -53,5 +53,24 @@ Kamus induk untuk istilah yang digunakan merentas bidang pembangunan perisian. I
 - **Webhook:** Panggilan HTTP automatik apabila sesuatu peristiwa berlaku.
 - **YAML:** Format konfigurasi yang sering digunakan dalam GitHub Actions.
 
+## Istilah teknikal tambahan
+- **ABR (Adaptive Bitrate):** Kaedah memilih kualiti media berdasarkan keadaan rangkaian dan buffer.
+- **BOM (Bill of Materials):** Metadata yang menyelaraskan versi beberapa dependency.
+- **DAVE:** Protokol Discord untuk penyulitan end-to-end media dalam sesi yang disokong.
+- **DASH:** Standard adaptive streaming yang menggunakan manifest MPD dan segmen media.
+- **DNS:** Sistem yang menterjemah nama domain kepada rekod rangkaian.
+- **E2EE:** End-to-End Encryption; penyulitan antara peserta komunikasi.
+- **HLS:** HTTP Live Streaming; kaedah streaming menggunakan playlist dan segmen.
+- **LOD:** Level of Detail; penggunaan model atau aset lebih ringkas apabila objek jauh.
+- **Migration:** Fail atau arahan terkawal untuk memindahkan struktur/data database dari satu versi ke versi lain.
+- **OAuth2:** Rangka kerja authorization untuk memberi akses terhad kepada aplikasi.
+- **Opus:** Codec audio yang direka untuk komunikasi dan media masa nyata.
+- **RTP:** Protokol untuk membawa paket media masa nyata.
+- **StateFlow:** Aliran Kotlin yang menyimpan nilai state terkini dan memancarkan perubahan.
+- **TLS:** Protokol kriptografi yang melindungi komunikasi rangkaian.
+- **UDP:** Protokol transport tanpa sambungan yang sering digunakan untuk media masa nyata.
+- **VOD (Video on Demand):** Kandungan video yang telah tersedia untuk dimainkan mengikut permintaan.
+- **Webhook:** Endpoint yang menerima pemberitahuan automatik apabila peristiwa berlaku.
+
 ## Cara menambah istilah
 Gunakan format **Istilah:** maksud ringkas, kegunaan dan contoh jika membantu. Letakkan istilah khusus bidang dalam kamus folder masing-masing dan istilah umum di sini.
