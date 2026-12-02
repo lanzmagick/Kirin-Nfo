@@ -4,7 +4,7 @@ Folder ini mengumpulkan rujukan alat pemprosesan media.
 
 ## Panduan
 
-- [Media Toolchain Guide](MEDIA_TOOLCHAIN_GUIDE.md) — FFmpeg, ffprobe, yt-dlp, aria2, Gallery-dl dan diagnosis pipeline media.
+- [Media Toolchain Guide](Media%20toolchain%20guide.md) — FFmpeg, ffprobe, yt-dlp, aria2, Gallery-dl dan diagnosis pipeline media.
 
 ## Skop
 
@@ -19,7 +19,7 @@ Pemasangan, command line, codec, container, protokol, streaming, output template
 
 ## Kamus istilah
 
-- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+- [Kamus istilah](Glossary.md) — definisi ringkas istilah teknikal bidang ini.
 ## Subfolder
 
 - [FFmpeg](ffmpeg/README.md) — pemprosesan audio/video.
