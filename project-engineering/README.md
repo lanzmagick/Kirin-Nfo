@@ -5,7 +5,7 @@ Pusat rujukan proses merancang, membina, menguji, menyerahkan dan menyelenggara 
 <details>
 <summary>Subfolder Project Engineering</summary>
 
-- [Project Planning](project-planning/README.md) — skop, keperluan, PMIS, risiko, dependency dan acceptance criteria.
+- [Project Planning](project-planning/README.md) — skop, keperluan, risiko, dependency dan acceptance criteria.
 - [Quality Assurance](quality-assurance/README.md) — test plan, regression, bug report, accessibility dan usability.
 - [Release dan Maintenance](release-maintenance/README.md) — build provenance, release checklist, rollback dan dokumentasi serahan.
 - [AI Handoff](ai-handoff/README.md) — project context, audit repository, sambung projek lama, decision log dan known issues.
