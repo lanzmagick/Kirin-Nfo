@@ -1,5 +1,8 @@
-# Southeast Asia History
+# Sejarah Asia Tenggara
 
-Subfolder ini menghimpunkan rujukan tentang kerajaan awal, jaringan perdagangan, kolonialisme, dekolonisasi dan negara moden Asia Tenggara.
+Jaringan perdagangan, kerajaan, agama, kolonialisme, kemerdekaan dan pembentukan negara.
 
-Panduan induk: [History dan Culture](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Sejarah Asia Tenggara](Sejarah%20Asia%20Tenggara.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
