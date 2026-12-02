@@ -22,3 +22,12 @@
 - **targetSdk:** Versi API sasaran untuk tingkah laku keserasian platform.
 - **ViewModel:** Komponen seni bina untuk mengurus state UI.
 - **WorkManager:** API untuk kerja latar belakang yang perlu dijadualkan.
+
+## Istilah UI dan state
+- **Composable:** Fungsi Kotlin yang digunakan untuk membina UI Jetpack Compose.
+- **Recomposition:** Proses Compose menjalankan semula bahagian UI apabila state yang diperhatikan berubah.
+- **State hoisting:** Memindahkan state ke parent supaya beberapa komponen boleh berkongsi dan mengawal state yang sama.
+- **Stateless UI:** Composable yang menerima nilai dan callback tanpa menyimpan state aplikasi sendiri.
+- **Lifecycle-aware collection:** Pengumpulan Flow yang mengambil kira lifecycle skrin supaya kerja UI tidak berjalan tanpa keperluan.
+- **SavedStateHandle:** Mekanisme ViewModel untuk menyimpan state kecil yang boleh dipulihkan selepas process recreation.
+- **Navigation route:** Identiti destinasi yang digunakan untuk berpindah antara skrin.
