@@ -19,6 +19,20 @@
 | [linux/](linux/README.md) | [Linux Commands](linux/Linux%20commands%20guide.md) | Terminal, fail, permission, servis dan rangkaian |
 | [game-development/](game-development/README.md) | [Godot Game Development](game-development/Godot%20game%20dev%20guide.md) | Scene, node, GDScript, 3D, UI dan export |
 | [sourcemod-l4d2/](sourcemod-l4d2/README.md) | [SourceMod & SourcePawn](sourcemod-l4d2/Sourcemod%20sourcepawn%20guide.md) | Plugin L4D2, event, hook, timer dan debugging |
+| [web-development/](web-development/README.md) | [Web Development](web-development/README.md) | HTML, CSS, JavaScript dan aksesibiliti web |
+| [python/](python/README.md) | [Python](python/README.md) | Bahasa Python, automasi dan ujian kod |
+| [databases/](databases/README.md) | [Databases](databases/README.md) | SQL, PostgreSQL, transaksi dan pemodelan data |
+| [cybersecurity/](cybersecurity/README.md) | [Cybersecurity](cybersecurity/README.md) | Keselamatan digital, OWASP, privasi dan pertahanan |
+| [networking/](networking/README.md) | [Networking](networking/README.md) | TCP/IP, DNS, protokol dan diagnosis rangkaian |
+| [data-science/](data-science/README.md) | [Data Science](data-science/README.md) | Analisis data, machine learning dan visualisasi |
+| [digital-design/](digital-design/README.md) | [Digital Design](digital-design/README.md) | UI/UX, grafik, tipografi dan warna |
+| [electronics-iot/](electronics-iot/README.md) | [Electronics dan IoT](electronics-iot/README.md) | Elektronik, microcontroller dan sensor |
+| [mathematics/](mathematics/README.md) | [Mathematics](mathematics/README.md) | Algebra, statistik, probability dan matematik diskret |
+| [productivity/](productivity/README.md) | [Productivity](productivity/README.md) | Dokumen, spreadsheet dan pengurusan pengetahuan |
+
+## Bidang rujukan umum
+
+Repo ini juga merangkumi pengetahuan yang tidak terikat kepada projek perbualan atau satu platform tertentu. Setiap bidang baharu mempunyai kamus, tiga subfolder dan panduan praktikal.
 
 ## Panduan GitHub tambahan
 
