@@ -1,5 +1,8 @@
-# Physical Geography
+# Geografi Fizikal Bumi
 
-Subfolder ini menghimpunkan rujukan tentang bentuk muka bumi, cuaca, iklim, air, tanah, geologi dan proses fizikal bumi.
+Struktur bumi, tektonik plat, kitaran air, cuaca, iklim dan hazard.
 
-Panduan induk: [Geography](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Geografi Fizikal Bumi](Geografi%20fizikal%20bumi.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
