@@ -1,5 +1,8 @@
-# World History
+# Garis Masa dan Kajian Sejarah Dunia
 
-Subfolder ini menghimpunkan rujukan tentang periodisasi, tamadun, perdagangan, revolusi, konflik dan perubahan global.
+Periodisasi, sumber primer/sekunder, perubahan masyarakat dan penilaian dakwaan sejarah.
 
-Panduan induk: [History dan Culture](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Garis Masa dan Kajian Sejarah Dunia](Garis%20masa%20dan%20kajian%20sejarah%20dunia.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
