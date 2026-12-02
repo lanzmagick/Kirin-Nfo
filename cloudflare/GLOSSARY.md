@@ -19,3 +19,12 @@
 - **Route:** Corak URL yang mengarahkan permintaan kepada Worker.
 - **Deployment:** Versi Worker yang diterbitkan.
 - **Rollback:** Kembali kepada versi deployment terdahulu.
+
+## Istilah D1 dan R2
+- **D1 migration:** Fail SQL bernombor yang merekod perubahan schema database dan digunakan mengikut turutan.
+- **Prepared statement:** Query SQL dengan placeholder yang menerima nilai melalui bind; membantu mengelakkan SQL injection.
+- **R2 object:** Fail atau data yang disimpan sebagai objek dalam bucket.
+- **Bucket:** Container logik untuk menyimpan objek R2.
+- **Object key:** Nama/laluan unik yang mengenal pasti objek dalam bucket.
+- **Object metadata:** Maklumat berkaitan objek seperti content type, custom metadata atau checksum.
+- **Database binding:** Nama runtime yang digunakan Worker untuk mengakses database.
