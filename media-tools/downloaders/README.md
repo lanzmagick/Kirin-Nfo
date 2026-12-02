@@ -9,6 +9,6 @@ Subfolder untuk alat muat turun media.
 - Playlist, cookies, format selection dan troubleshooting.
 
 ## Panduan terperinci
-- [yt-dlp Format Selection](YTDLP_FORMAT_SELECTION.md) — format ID, selector video/audio, had resolusi, output template, ekstrak audio dan integrasi aplikasi.
+- [yt-dlp Format Selection](Ytdlp%20format%20selection.md) — format ID, selector video/audio, had resolusi, output template, ekstrak audio dan integrasi aplikasi.
 
-Gunakan hanya kandungan yang anda berhak akses dan patuhi terma laman. Istilah: [Kamus Media](../GLOSSARY.md).
+Gunakan hanya kandungan yang anda berhak akses dan patuhi terma laman. Istilah: [Kamus Media](../Glossary.md).
