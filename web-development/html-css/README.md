@@ -1,13 +1,8 @@
-# HTML dan CSS
+# Asas HTML dan CSS
 
-Subfolder ini menghimpunkan rujukan tentang struktur HTML semantik, selector, cascade, box model, Flexbox, Grid dan responsive layout.
+Struktur semantik, cascade, box model, Flexbox, Grid dan responsive layout.
 
-## Skop
-- Struktur HTML semantik.
-- Selector.
-- Cascade.
-- Box model.
-- Flexbox.
-- Grid dan responsive layout.
+## Panduan utama
+- [Asas HTML dan CSS](Asas%20html%20dan%20css.md)
 
-Panduan induk: [Web Development](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
