@@ -1,5 +1,8 @@
-# Academic Writing
+# Penulisan Akademik dan Citation
 
-Subfolder ini menghimpunkan rujukan tentang struktur esei, tesis, hujah, penyelidikan, bukti, citation dan integriti akademik.
+Soalan kajian, struktur esei, penilaian sumber, citation dan integriti akademik.
 
-Panduan induk: [Languages dan Writing](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Penulisan Akademik dan Citation](Penulisan%20akademik%20dan%20citation.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
