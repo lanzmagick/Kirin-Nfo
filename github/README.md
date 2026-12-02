@@ -8,15 +8,15 @@ Folder ini menyimpan panduan GitHub dalam **Bahasa Melayu** untuk mengurus repos
 
 | Dokumen | Kandungan |
 |---|---|
-| [WORKFLOW_OPTIONS_REFERENCE.md](WORKFLOW_OPTIONS_REFERENCE.md) | 25 input yang boleh dipertimbangkan untuk Run workflow |
-| [ACTIONS_GUIDE.md](ACTIONS_GUIDE.md) | GitHub Actions, trigger, job, step dan matrix |
-| [RELEASE_GUIDE.md](RELEASE_GUIDE.md) | Tag, Release, prerelease, stable dan APK assets |
-| [SECURITY_GUIDE.md](SECURITY_GUIDE.md) | Secrets, permissions, Dependabot dan keselamatan |
-| [BRANCHING_GUIDE.md](BRANCHING_GUIDE.md) | Branch, fork, commit, pull request dan branch protection |
-| [PROJECT_AUTOMATION.md](PROJECT_AUTOMATION.md) | Issues, Projects, labels dan milestones |
-| [GITHUB_API_GUIDE.md](GITHUB_API_GUIDE.md) | REST/GraphQL API, CLI, webhook dan automasi |
-| [PAGES_AND_DOCUMENTATION.md](PAGES_AND_DOCUMENTATION.md) | README, Markdown, Wiki, Pages dan Mermaid |
-| [GITHUB_REPOSITORY_MAINTENANCE.md](GITHUB_REPOSITORY_MAINTENANCE.md) | Aliran kerja harian, PR, Actions, secrets, release dan pemulihan |
+| [Workflow%20options%20reference.md](Workflow%20options%20reference.md) | 25 input yang boleh dipertimbangkan untuk Run workflow |
+| [Actions%20guide.md](Actions%20guide.md) | GitHub Actions, trigger, job, step dan matrix |
+| [Release%20guide.md](Release%20guide.md) | Tag, Release, prerelease, stable dan APK assets |
+| [Security%20guide.md](Security%20guide.md) | Secrets, permissions, Dependabot dan keselamatan |
+| [Branching%20guide.md](Branching%20guide.md) | Branch, fork, commit, pull request dan branch protection |
+| [Project%20automation.md](Project%20automation.md) | Issues, Projects, labels dan milestones |
+| [Github%20api%20guide.md](Github%20api%20guide.md) | REST/GraphQL API, CLI, webhook dan automasi |
+| [Pages%20and%20documentation.md](Pages%20and%20documentation.md) | README, Markdown, Wiki, Pages dan Mermaid |
+| [Github%20repository%20maintenance.md](Github%20repository%20maintenance.md) | Aliran kerja harian, PR, Actions, secrets, release dan pemulihan |
 
 ## Cara menggunakan
 
@@ -35,7 +35,7 @@ Folder ini menyimpan panduan GitHub dalam **Bahasa Melayu** untuk mengurus repos
 
 ## Kamus istilah
 
-- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+- [Kamus istilah](Glossary.md) — definisi ringkas istilah teknikal bidang ini.
 ## Subfolder
 
 - [Actions](actions/README.md) — workflow dan automasi.
