@@ -8,7 +8,8 @@ Subfolder untuk proses build, tandatangan dan pengedaran aplikasi.
 - Keystore, signing config dan versioning.
 - ProGuard/R8, lint, test dan troubleshooting build.
 
-## Panduan terperinci
+## Panduan
 - [Signing, Variant dan ABI Build](Android%20signing%20abi%20build.md) — split APK, signing config, rahsia CI, semakan signature dan versioning.
+- [Build reproducible dan release pipeline Android](Build%20reproducible%20dan%20release%20pipeline%20Android.md) — toolchain, CI signing, signature check, install smoke test dan release gate.
 
-Istilah: [Kamus Android](../Glossary.md). Indeks: [Android](../README.md).
+Indeks: [Android](../README.md). Kamus: [Glossary](../Glossary.md).
