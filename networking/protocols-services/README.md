@@ -1,14 +1,8 @@
-# Protocols dan Services
+# Protokol Rangkaian dan Servis
 
-Subfolder ini menghimpunkan rujukan tentang DNS, DHCP, HTTP, TLS, TCP, UDP, SSH and email protocols.
+DNS, DHCP, HTTP, TLS, SSH, SMTP, IMAP, TCP dan UDP.
 
-## Skop
-- DNS.
-- DHCP.
-- HTTP.
-- TLS.
-- TCP.
-- UDP.
-- SSH and email protocols.
+## Panduan utama
+- [Protokol Rangkaian dan Servis](Protokol%20rangkaian%20dan%20servis.md)
 
-Panduan induk: [Networking](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
