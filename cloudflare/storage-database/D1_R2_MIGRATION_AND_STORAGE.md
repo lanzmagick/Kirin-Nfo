@@ -108,6 +108,9 @@ interface Env {
 }
 
 // Simpan objek
+if (!request.body) {
+  return new Response("Request body diperlukan", { status: 400 });
+}
 await env.BACKUPS.put("backups/daily/archive.zip", request.body);
 
 // Dapatkan objek
