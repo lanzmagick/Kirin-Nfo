@@ -39,3 +39,11 @@
 - **uses:** Action atau reusable workflow yang digunakan.
 - **with:** Parameter untuk action.
 - **secrets:** Nilai rahsia yang diperlukan oleh langkah atau workflow.
+
+## Istilah tambahan: Matrix dan cache
+- **Cache key:** Kunci unik yang digunakan untuk mencari cache berdasarkan OS, konfigurasi atau fail input.
+- **Restore key:** Awalan fallback untuk memulihkan cache yang hampir sepadan apabila cache key tepat tiada.
+- **Fail-fast:** Tetapan matrix yang boleh menghentikan job lain apabila satu kombinasi gagal.
+- **Max-parallel:** Had bilangan job matrix yang berjalan serentak.
+- **Concurrency group:** Kumpulan workflow/job yang tidak patut menjalankan proses bertindih.
+- **Runner image:** Imej persekitaran sistem operasi yang digunakan runner hosted.
