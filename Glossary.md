@@ -89,5 +89,22 @@ Kamus induk untuk istilah yang digunakan merentas bidang pembangunan perisian. I
 - **UX:** User Experience; pengalaman keseluruhan menggunakan produk.
 - **UI:** User Interface; permukaan interaksi antara pengguna dan produk.
 
+## Istilah ilmu umum
+- **Biodiversity:** Kepelbagaian genetik, spesies dan ekosistem.
+- **Citation:** Maklumat rujukan yang mengiktiraf sumber idea, data atau petikan.
+- **Climate:** Corak statistik keadaan atmosfera dalam jangka masa panjang.
+- **Ecosystem:** Interaksi organisma dengan persekitaran fizikal.
+- **GDP/KDNK:** Nilai tambah pengeluaran akhir dalam ekonomi bagi tempoh tertentu.
+- **GIS:** Geographic Information System untuk mengurus dan menganalisis maklumat spatial.
+- **Inflation:** Kenaikan umum paras harga dari masa ke masa.
+- **Localization:** Penyesuaian kandungan kepada bahasa, budaya dan aturan tempatan.
+- **Migration (population):** Perpindahan manusia antara tempat untuk tempoh tertentu.
+- **Periodization:** Pembahagian sejarah kepada tempoh bagi tujuan analisis.
+- **Plate Tectonics:** Teori pergerakan plat litosfera bumi.
+- **Primary Source:** Bukti yang berasal daripada tempoh atau peristiwa yang dikaji.
+- **Soil pH:** Ukuran keasidan atau kealkalian tanah.
+- **Supply and Demand:** Model hubungan antara kuantiti yang ditawarkan dan diminta pada pelbagai harga.
+- **Translation:** Pemindahan makna dari bahasa sumber ke bahasa sasaran.
+
 ## Cara menambah istilah
 Gunakan format **Istilah:** maksud ringkas, kegunaan dan contoh jika membantu. Letakkan istilah khusus bidang dalam kamus folder masing-masing dan istilah umum di sini.
