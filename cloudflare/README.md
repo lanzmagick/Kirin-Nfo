@@ -20,3 +20,8 @@ Workers, Pages, D1, R2, bindings, environment, migration SQL, API design, backup
 ## Kamus istilah
 
 - [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+## Subfolder
+
+- [Workers](workers/README.md) — runtime, Wrangler dan deployment.
+- [Storage & Database](storage-database/README.md) — D1, R2, KV dan backup.
+- [Backend Security](backend-security/README.md) — API, authentication dan perlindungan servis.
