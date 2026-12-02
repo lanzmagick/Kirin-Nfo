@@ -2,10 +2,14 @@
 
 Rujukan keselamatan digital yang berorientasikan pertahanan, pengurangan risiko dan perlindungan pengguna.
 
-## Subfolder
+<details>
+<summary>Subfolder Cybersecurity</summary>
+
 - [Security Fundamentals](security-fundamentals/README.md) — threat model, risk, authentication, authorization dan hardening.
 - [Web Application Security](web-application-security/README.md) — OWASP, input validation, session dan API security.
 - [Privacy dan Defense](privacy-defense/README.md) — data minimization, backup, incident response dan privasi.
+
+</details>
 
 ## Kamus dan sumber
 - [Glossary](Glossary.md)
