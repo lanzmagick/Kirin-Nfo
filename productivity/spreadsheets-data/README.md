@@ -1,13 +1,8 @@
-# Spreadsheets dan Data
+# Spreadsheet Formula dan Analisis
 
-Subfolder ini menghimpunkan rujukan tentang cell references, formulas, lookup, conditional logic, data validation, pivot tables and charts.
+Struktur data, formula, cell reference, lookup, pivot, chart dan audit.
 
-## Skop
-- Cell references.
-- Formulas.
-- Lookup.
-- Conditional logic.
-- Data validation.
-- Pivot tables and charts.
+## Panduan utama
+- [Spreadsheet Formula dan Analisis](Spreadsheet%20formula%20dan%20analisis.md)
 
-Panduan induk: [Productivity](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
