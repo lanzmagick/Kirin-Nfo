@@ -20,3 +20,8 @@ Android SDK, komponen aplikasi, lifecycle, storage, networking, testing, debuggi
 ## Kamus istilah
 
 - [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+## Subfolder
+
+- [Fundamentals](fundamentals/README.md) — asas platform dan komponen Android.
+- [UI](ui/README.md) — paparan, navigation dan reka bentuk antara muka.
+- [Build & Release](build-release/README.md) — APK/AAB, signing dan proses release.
