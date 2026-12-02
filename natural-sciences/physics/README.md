@@ -1,5 +1,8 @@
-# Physics
+# Asas Fizik
 
-Subfolder ini menghimpunkan rujukan tentang mekanik, gerakan, daya, tenaga, gelombang, haba, elektrik dan magnetisme.
+Unit SI, gerakan, Hukum Newton, tenaga, gelombang dan elektrik.
 
-Panduan induk: [Natural Sciences](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Asas Fizik](Asas%20fizik.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
