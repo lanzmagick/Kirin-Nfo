@@ -7,9 +7,8 @@ Rujukan kerja digital harian, dokumen, spreadsheet, pengurusan maklumat dan kola
 - [Spreadsheets dan Data](spreadsheets-data/README.md) — formula, data validation, pivot dan chart.
 - [Knowledge Management](knowledge-management/README.md) — nota, struktur maklumat, metadata dan backup.
 
-## Sumber rasmi
+## Kamus dan sumber
+- [Glossary](Glossary.md)
 - [Microsoft 365 Help](https://support.microsoft.com/microsoft-365)
 - [Google Workspace Learning Center](https://support.google.com/a/users/)
 - [LibreOffice Documentation](https://documentation.libreoffice.org/)
-
-[Kamus Productivity](Glossary.md)
