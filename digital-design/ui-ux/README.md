@@ -10,7 +10,7 @@ Pusat rujukan pengalaman pengguna dari penyelidikan awal sehingga handoff kepada
 - [Information Architecture, Wireframe dan Prototaip](Information%20architecture%20wireframe%20dan%20prototaip.md) — navigation, flow, screen inventory dan ujian prototype.
 - [Sistem Design Tokens dan Component Library](Sistem%20design%20tokens%20dan%20component%20library.md) — foundation, semantic tokens, component contract dan governance.
 - [Heuristik Usability, Accessibility dan Ujian](Heuristik%20usability%20accessibility%20dan%20ujian.md) — heuristik, WCAG, accessibility baseline dan metrik.
-- [Serahan UI UX kepada Developer](Serahan%20UI%20UX%20kepada%20developer.md) — screen specification, responsive rules, assets dan acceptance criteria.
+- [Serahan UI UX kepada Developer](Serahan%20ui%20ux%20kepada%20developer.md) — screen specification, responsive rules, assets dan acceptance criteria.
 
 </details>
 
