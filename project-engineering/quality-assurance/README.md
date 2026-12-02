@@ -2,11 +2,7 @@
 
 Subfolder ini menyediakan checklist ujian dan kaedah membina bukti bahawa fungsi berjalan seperti yang dijangka.
 
-## Skop
-- Test plan dan test matrix.
-- Unit, integration, UI dan manual test.
-- Reproduction steps dan bug report.
-- Regression dan performance check.
-- Build verification dan evidence.
+## Panduan utama
+- [Template test plan bug report dan regression](Template%20test%20plan%20bug%20report%20dan%20regression.md) — smoke test Android, SourceMod, VPK, GitHub Pages, Blogger dan bug reproduction.
 
 Panduan induk: [Project Engineering](../README.md). Kamus: [Glossary](../Glossary.md).
