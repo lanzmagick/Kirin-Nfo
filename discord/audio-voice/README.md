@@ -9,6 +9,6 @@ Subfolder untuk sambungan suara dan pemprosesan audio.
 - Buffering, reconnect, latency dan resource cleanup.
 
 ## Panduan terperinci
-- [Voice Audio Pipeline](DISCORD_VOICE_AUDIO_PIPELINE.md) — proses join, Opus 48 kHz, FFmpeg, UDP, DAVE E2EE dan diagnosis audio.
+- [Voice Audio Pipeline](Discord%20voice%20audio%20pipeline.md) — proses join, Opus 48 kHz, FFmpeg, UDP, DAVE E2EE dan diagnosis audio.
 
-Istilah: [Kamus Discord](../GLOSSARY.md). Indeks: [Discord](../README.md).
+Istilah: [Kamus Discord](../Glossary.md). Indeks: [Discord](../README.md).
