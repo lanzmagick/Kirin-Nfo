@@ -34,3 +34,7 @@
 5. Sertakan sumber rasmi, contoh dan nota versi apabila sesuai.
 6. Jangan campurkan rahsia, token, kata laluan atau data peribadi dalam dokumentasi.
 7. Dokumen rujukan tidak bermaksud sesuatu konfigurasi telah diaktifkan dalam projek.
+## Susunan subfolder
+
+Setiap folder utama boleh mempunyai subfolder mengikut topik. Semua subfolder mesti kekal di dalam kategori root yang berkaitan — contohnya `android/ui/`, bukannya diwujudkan sebagai folder root baharu. Setiap subfolder menggunakan `README.md` sebagai indeks dan boleh mempunyai kamus atau panduan khusus.
+
