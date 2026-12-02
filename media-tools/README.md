@@ -1,19 +1,18 @@
 # Alat Media
 
-Folder ini mengumpulkan nota, panduan, contoh konfigurasi dan penyelesaian masalah berkaitan **Alat Media**.
+Folder ini mengumpulkan rujukan alat pemprosesan media.
 
-## Skop rujukan
+## Panduan
 
-Rujukan alat pemprosesan dan muat turun media seperti FFmpeg, yt-dlp, aria2 dan Gallery-dl: pemasangan, pilihan arahan, format, protokol, streaming, penukaran dan penyelesaian masalah.
+- [Media Toolchain Guide](MEDIA_TOOLCHAIN_GUIDE.md) — FFmpeg, ffprobe, yt-dlp, aria2, Gallery-dl dan diagnosis pipeline media.
 
-## Susunan kandungan
+## Skop
 
-- Simpan setiap topik besar dalam fail Markdown berasingan.
-- Gunakan Bahasa Melayu untuk penerangan; kekalkan nama API, command, class dan istilah teknikal asal.
-- Sertakan contoh yang boleh diuji dan nyatakan versi alat/perisian jika ia penting.
-- Bezakan contoh umum dengan konfigurasi yang benar-benar digunakan dalam projek.
-- Jangan simpan token, kata laluan, keystore atau data peribadi di sini.
+Pemasangan, command line, codec, container, protokol, streaming, output template, sambungan muat turun dan troubleshooting.
 
-## Nota
+## Prinsip
 
-Panduan khusus akan ditambah mengikut keperluan. Folder ini menjadi tempat rujukan, bukan konfigurasi yang akan dijalankan secara automatik.
+- Gunakan alat mengikut lesen, hak pemilikan dan terma laman sumber.
+- Jangan simpan cookies, token atau header Authorization dalam Git.
+- Semak format dan protocol yang disokong sebelum membina pipeline.
+- Tapis maklumat sulit daripada log.
