@@ -1,12 +1,8 @@
-# Data Modeling
+# Reka Bentuk Data dan Normalisasi
 
-Subfolder ini menghimpunkan rujukan tentang entity relationship, normalization, keys, constraints, schema changes dan migrations.
+Entiti, relationship, primary key, normalization, constraints dan schema migration.
 
-## Skop
-- Entity relationship.
-- Normalization.
-- Keys.
-- Constraints.
-- Schema changes dan migrations.
+## Panduan utama
+- [Reka Bentuk Data dan Normalisasi](Reka%20bentuk%20data%20dan%20normalisasi.md)
 
-Panduan induk: [Databases](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
