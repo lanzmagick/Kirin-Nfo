@@ -1,11 +1,8 @@
-# Privacy dan Defense
+# Privasi Digital dan Pemulihan Insiden
 
-Subfolder ini menghimpunkan rujukan tentang data minimization, secure accounts, tracking awareness, incident response and recovery.
+Data minimization, account security, digital footprint, backup dan incident recovery.
 
-## Skop
-- Data minimization.
-- Secure accounts.
-- Tracking awareness.
-- Incident response and recovery.
+## Panduan utama
+- [Privasi Digital dan Pemulihan Insiden](Privasi%20digital%20dan%20pemulihan%20insiden.md)
 
-Panduan induk: [Cybersecurity](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
