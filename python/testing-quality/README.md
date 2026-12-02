@@ -1,13 +1,8 @@
-# Testing dan Quality
+# Ujian dan Kualiti Kod Python
 
-Subfolder ini menghimpunkan rujukan tentang pytest, fixtures, parametrization, type hints, lint, formatting dan code coverage.
+pytest, fixtures, parametrization, coverage dan amalan pengujian.
 
-## Skop
-- Pytest.
-- Fixtures.
-- Parametrization.
-- Type hints.
-- Lint.
-- Formatting dan code coverage.
+## Panduan utama
+- [Ujian dan Kualiti Kod Python](Ujian%20dan%20kualiti%20kod%20Python.md)
 
-Panduan induk: [Python](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
