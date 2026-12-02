@@ -1,15 +1,8 @@
-# Electronics Basics
+# Asas Elektronik dan Litar
 
-Subfolder ini menghimpunkan rujukan tentang voltage, current, resistance, power, Ohm law, circuit diagrams, resistors, capacitors and safe measurement.
+Voltage, current, resistance, Ohm law, komponen dan keselamatan voltan rendah.
 
-## Skop
-- Voltage.
-- Current.
-- Resistance.
-- Power.
-- Ohm law.
-- Circuit diagrams.
-- Resistors.
-- Capacitors and safe measurement.
+## Panduan utama
+- [Asas Elektronik dan Litar](Asas%20elektronik%20dan%20litar.md)
 
-Panduan induk: [Electronics dan IoT](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
