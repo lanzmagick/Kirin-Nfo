@@ -1,12 +1,8 @@
-# Relational Databases
+# Transaksi, Index dan Prestasi
 
-Subfolder ini menghimpunkan rujukan tentang PostgreSQL, transactions, indexes, constraints, isolation dan query plans.
+ACID, isolation, index, EXPLAIN, constraint serta backup dan restore.
 
-## Skop
-- PostgreSQL.
-- Transactions.
-- Indexes.
-- Constraints.
-- Isolation dan query plans.
+## Panduan utama
+- [Transaksi, Index dan Prestasi](Transaksi%20index%20dan%20prestasi.md)
 
-Panduan induk: [Databases](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
