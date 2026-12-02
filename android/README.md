@@ -16,3 +16,7 @@ Android SDK, komponen aplikasi, lifecycle, storage, networking, testing, debuggi
 - Nyatakan versi SDK/JDK/AGP apabila ia mempengaruhi arahan.
 - Jangan masukkan token, kata laluan atau keystore ke repository.
 - Bezakan contoh dokumentasi daripada konfigurasi projek sebenar.
+
+## Kamus istilah
+
+- [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
