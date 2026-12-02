@@ -1,12 +1,8 @@
-# Data Analysis
+# Analisis Data dengan pandas
 
-Subfolder ini menghimpunkan rujukan tentang data import, cleaning, missing values, grouping, summaries and reproducible analysis.
+Import, cleaning, missing values, filter, grouping dan data quality.
 
-## Skop
-- Data import.
-- Cleaning.
-- Missing values.
-- Grouping.
-- Summaries and reproducible analysis.
+## Panduan utama
+- [Analisis Data dengan pandas](Analisis%20data%20dengan%20pandas.md)
 
-Panduan induk: [Data Science](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
