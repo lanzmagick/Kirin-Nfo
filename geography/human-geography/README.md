@@ -1,5 +1,8 @@
-# Human Geography
+# Geografi Manusia dan Masyarakat
 
-Subfolder ini menghimpunkan rujukan tentang penduduk, migrasi, bandar, budaya, ekonomi dan hubungan manusia dengan tempat.
+Penduduk, migrasi, urbanisasi, budaya, ekonomi dan data spatial.
 
-Panduan induk: [Geography](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Geografi Manusia dan Masyarakat](Geografi%20manusia%20dan%20masyarakat.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
