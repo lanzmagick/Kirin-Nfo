@@ -1,5 +1,8 @@
-# Cultural Heritage
+# Pemuliharaan Warisan Budaya
 
-Subfolder ini menghimpunkan rujukan tentang tapak warisan, artifak, tradisi, pemuliharaan, muzium dan dokumentasi sejarah.
+Warisan ketara/tidak ketara, dokumentasi, konservasi dan etika komuniti.
 
-Panduan induk: [History dan Culture](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Pemuliharaan Warisan Budaya](Pemuliharaan%20warisan%20budaya.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
