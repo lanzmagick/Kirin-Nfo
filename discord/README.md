@@ -20,3 +20,8 @@ Discord REST API, Gateway, OAuth2, permission, bot lifecycle, voice connection, 
 ## Kamus istilah
 
 - [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+## Subfolder
+
+- [Bot API](bot-api/README.md) — REST, Gateway dan interactions.
+- [Audio & Voice](audio-voice/README.md) — voice connection dan pipeline audio.
+- [Integrations](integrations/README.md) — webhook dan servis luaran.
