@@ -1,5 +1,8 @@
-# Ecology dan Biodiversity
+# Asas Ekologi dan Biodiversiti
 
-Subfolder ini menghimpunkan rujukan tentang habitat, spesies, rantai makanan, ekosistem, pemuliharaan dan biodiversiti.
+Habitat, niche, food web, kitaran nutrien, ancaman dan pemuliharaan.
 
-Panduan induk: [Environment dan Agriculture](../README.md). Kamus: [Glossary](../Glossary.md).
+## Panduan utama
+- [Asas Ekologi dan Biodiversiti](Asas%20ekologi%20dan%20biodiversiti.md)
+
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
