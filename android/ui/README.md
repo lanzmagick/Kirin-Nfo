@@ -9,6 +9,6 @@ Subfolder untuk pembinaan antara muka Android.
 - Animation, dialogs, menus dan adaptive layouts.
 
 ## Panduan terperinci
-- [State, ViewModel dan Navigation](ANDROID_UI_STATE_NAVIGATION.md) — susunan UI, StateFlow, lifecycle-aware collection dan pemilihan tempat simpan state.
+- [State, ViewModel dan Navigation](Android%20ui%20state%20navigation.md) — susunan UI, StateFlow, lifecycle-aware collection dan pemilihan tempat simpan state.
 
-Istilah: [Kamus Android](../GLOSSARY.md). Indeks: [Android](../README.md).
+Istilah: [Kamus Android](../Glossary.md). Indeks: [Android](../README.md).
