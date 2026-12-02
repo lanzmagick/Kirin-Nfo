@@ -1,12 +1,8 @@
-# Machine Learning
+# Asas Machine Learning
 
-Subfolder ini menghimpunkan rujukan tentang problem framing, train/test split, preprocessing, models, validation and metrics.
+Problem framing, dataset split, preprocessing, baseline, validation dan model metrics.
 
-## Skop
-- Problem framing.
-- Train/test split.
-- Preprocessing.
-- Models.
-- Validation and metrics.
+## Panduan utama
+- [Asas Machine Learning](Asas%20machine%20learning.md)
 
-Panduan induk: [Data Science](../README.md). Kamus: [Glossary](../Glossary.md).
+Kamus bidang: [Glossary](../Glossary.md). Indeks kategori: [Kembali ke kategori](../README.md).
