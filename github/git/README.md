@@ -9,6 +9,6 @@ Subfolder ini mengumpulkan rujukan penggunaan Git.
 - Reset, revert, stash dan pemulihan perubahan.
 
 ## Panduan terperinci
-- [Branch, Rebase dan Pemulihan](GIT_BRANCH_REBASE_RECOVERY.md) — aliran kerja branch, conflict, revert, reset, cherry-pick dan reflog.
+- [Branch, Rebase dan Pemulihan](Git%20branch%20rebase%20recovery.md) — aliran kerja branch, conflict, revert, reset, cherry-pick dan reflog.
 
-Istilah: [Kamus GitHub](../GLOSSARY.md). Panduan induk: [GitHub](../README.md).
+Istilah: [Kamus GitHub](../Glossary.md). Panduan induk: [GitHub](../README.md).
