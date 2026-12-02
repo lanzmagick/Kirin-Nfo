@@ -21,3 +21,8 @@ Kotlin/JVM, Kotlin Android, coroutines, Gradle Kotlin DSL, version catalog, Andr
 ## Kamus istilah
 
 - [Kamus istilah](GLOSSARY.md) — definisi ringkas istilah teknikal bidang ini.
+## Subfolder
+
+- [Kotlin](kotlin/README.md) — bahasa dan sintaks Kotlin.
+- [Coroutines & Flow](coroutines-flow/README.md) — asynchronous dan state stream.
+- [Gradle](gradle/README.md) — build system dan dependency.
