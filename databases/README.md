@@ -7,9 +7,8 @@ Rujukan reka bentuk data, SQL, pangkalan data relational, transaksi, indeks dan 
 - [Relational Databases](relational-databases/README.md) — PostgreSQL, schema, transaksi dan indeks.
 - [Data Modeling](data-modeling/README.md) — normalisasi, relationship, constraints dan migration.
 
-## Sumber rasmi
+## Kamus dan sumber
+- [Glossary](Glossary.md)
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/current/)
 - [PostgreSQL Tutorial](https://www.postgresql.org/docs/current/tutorial.html)
 - [SQLite Documentation](https://www.sqlite.org/docs.html)
-
-[Kamus Databases](Glossary.md)
