@@ -13,9 +13,9 @@ Subfolder untuk pembinaan antara muka Android menggunakan Views atau Jetpack Com
 <summary>Panduan terperinci</summary>
 
 - [Android UI State dan Navigation](Android%20ui%20state%20navigation.md) — state, ViewModel, StateFlow dan navigation.
-- [Android UI UX dan Adaptive Layouts](Android%20UI%20UX%20dan%20adaptive%20layouts.md) — window size, screen state, adaptive navigation dan responsive behavior.
-- [Design System dan Komponen Compose](Design%20system%20dan%20komponen%20Compose.md) — theme, component contract, previews dan reusable UI.
-- [Accessibility, Motion dan UI Testing](Accessibility%20motion%20dan%20UI%20testing.md) — TalkBack, reduced motion, semantics dan regression test.
+- [Android UI UX dan Adaptive Layouts](Android%20ui%20ux%20dan%20adaptive%20layouts.md) — window size, screen state, adaptive navigation dan responsive behavior.
+- [Design System dan Komponen Compose](Design%20system%20dan%20komponen%20compose.md) — theme, component contract, previews dan reusable UI.
+- [Accessibility, Motion dan UI Testing](Accessibility%20motion%20dan%20ui%20testing.md) — TalkBack, reduced motion, semantics dan regression test.
 
 </details>
 
